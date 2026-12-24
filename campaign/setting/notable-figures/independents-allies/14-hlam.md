@@ -10,17 +10,17 @@
 
 ## Background
 
-Hlam's a venerable Calishite hermit monk who's lived in a cave halfway up Mount Waterdeep's western slope for longer than anyone in the city's thought to check. He serves Tyr through the Way of the Sacred Fists and holds the title of grand master of the Order of the Even-Handed. The Order of the Gauntlet counts him a staunch ally, and he's an old acquaintance of Aurinax the gold dragon.
+Hlam is a venerable Calishite hermit monk who's lived in a cave halfway up Mount Waterdeep's western slope for longer than anyone in the city's thought to check. He serves Tyr through the Way of the Sacred Fists and holds the title of grand master of the Order of the Even-Handed. The Order of the Gauntlet counts him a staunch ally, and he's an old acquaintance of Aurinax the gold dragon.
 
-Two years ago Vajra Safahr climbed the slope to ask him a question. She argued with his answer and hasn't returned or sent anyone since. Hlam's felt the Splinter — Manshoon's Black Network cell — drawing its net over the city again, reading it as an old wrongness in a familiar shape that he can't name. For tendays he's also felt a patient resonance beneath the city, which comes from the Stone of Golorr and the Vault of Dragons, though he doesn't know what it is.
+Two years ago Vajra Safahr climbed the slope to ask him a question. She argued with his answer and hasn't returned or sent anyone since. Hlam has felt the Splinter — Manshoon's Black Network cell — drawing its net over the city again, reading it as an old wrongness in a familiar shape that he can't name. For tendays he's also felt a patient resonance beneath the city, which comes from the Stone of Golorr and the Vault of Dragons, though he doesn't know what it is.
 
-Hlam dislikes visitors who come for validation. He judges every one of them by whether they answer him honestly. He offers wisdom to those who can receive it and intervenes only when the peril's great enough to justify leaving his cave. PCs who negotiate with Aurinax in Hlam's presence gain advantage on Persuasion checks.
+Hlam dislikes visitors who come for validation. He judges every one of them by whether they answer him honestly. He offers wisdom to those who can receive it and intervenes only when the peril is great enough to justify leaving his cave. PCs who negotiate with Aurinax in Hlam's presence gain advantage on Persuasion checks.
 
 **Personal goals.** Hlam wants to serve Tyr through the Way of the Sacred Fists, offer wisdom to those who can receive it, and intervene only when the peril is great enough to justify leaving his cave.
 
 ## Personality
 
-Students come back "confused, bruised, and not inclined to visit again." Those he trusts receive pearls of wisdom. When the situation demands it, he descends to fight with devastating skill. He's lived long enough to know when inaction's the greater sin; his rare interventions carry that certainty.
+Students come back "confused, bruised, and not inclined to visit again." Those he trusts receive pearls of wisdom. When the situation demands it, he descends to fight with devastating skill. He's lived long enough to know when inaction is the greater sin; his rare interventions carry that certainty.
 
 ## Connections
 
@@ -33,7 +33,7 @@ Students come back "confused, bruised, and not inclined to visit again." Those h
 
 ## Overview
 
-Hlam's a venerable Calishite hermit monk who lives in a cave halfway up Mount Waterdeep, offers cryptic wisdom to those who seek him out, and descends only when the peril's great enough to justify it.
+Hlam is a venerable Calishite hermit monk who lives in a cave halfway up Mount Waterdeep, offers cryptic wisdom to those who seek him out, and descends only when the peril is great enough to justify it.
 
 ## Roleplaying Information
 
@@ -41,7 +41,7 @@ Hlam's a venerable Calishite hermit monk who lives in a cave halfway up Mount Wa
 
 **Emotions.** Hlam most often feels ancient serenity, dry humor, patient disappointment in would-be students, unyielding commitment to justice, gentle curiosity about the world below, and a calm that deepens rather than wavers under threat.
 
-**Motivations.** Hlam wants to serve Tyr through the Way of the Sacred Fists, offer wisdom to those who can receive it, and intervene only when the peril's great enough to justify leaving his cave.
+**Motivations.** Hlam wants to serve Tyr through the Way of the Sacred Fists, offer wisdom to those who can receive it, and intervene only when the peril is great enough to justify leaving his cave.
 
 **Inspirations.** When playing Hlam, channel Mr. Miyagi (*The Karate Kid*), Pai Mei (*Kill Bill*), and Gandalf (*The Lord of the Rings*).
 
@@ -64,7 +64,7 @@ Hlam's a venerable Calishite hermit monk who lives in a cave halfway up Mount Wa
 
 ## Character Information
 
-**Persona.** Students come back "confused, bruised, and not inclined to visit again." Those he trusts receive pearls of wisdom. When the situation demands it, he descends to fight with devastating skill. Deep down, he's lived long enough to know when inaction's the greater sin; his rare interventions carry that certainty.
+**Persona.** Students come back "confused, bruised, and not inclined to visit again." Those he trusts receive pearls of wisdom. When the situation demands it, he descends to fight with devastating skill. Deep down, he's lived long enough to know when inaction is the greater sin; his rare interventions carry that certainty.
 
 **Morale.** In a fight, Hlam wades in with Sacred Fists discipline, targeting the most dangerous threat with precise, overwhelming force. He bows once. That's the warning.
 

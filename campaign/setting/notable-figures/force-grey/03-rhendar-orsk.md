@@ -10,7 +10,7 @@
 
 ## Background
 
-Rhendar Orsk's a grey-haired shield dwarf with eleven years in Force Grey. He wears scarred splint armor and speaks two words at a time — nouns and verbs, no ornament. He came up through the Gray Hands, earned his Griffon ranks, and stayed when others rotated out or died. At Renown 25, Force Grey members can call him for one mission per quest, up to seven days, with three days' notice. At Renown 50, he serves on the Force Grey Commander's standing team under Ysmay Halvane's lead, alongside Garrick Stoll and Sera Vantry.
+Rhendar Orsk is a grey-haired shield dwarf with eleven years in Force Grey. He wears scarred splint armor and speaks two words at a time — nouns and verbs, no ornament. He came up through the Gray Hands, earned his Griffon ranks, and stayed when others rotated out or died. At Renown 25, Force Grey members can call him for one mission per quest, up to seven days, with three days' notice. At Renown 50, he serves on the Force Grey Commander's standing team under Ysmay Halvane's lead, alongside Garrick Stoll and Sera Vantry.
 
 Rhendar's Friendly but slow to warm. He's seen the turnover — the wiki's older cadre took in new members steadily because so many died — and he carries the grief of colleagues he's outlived. He reports to Vajra on return from each mission. He won't kill a captive, and he won't leave a downed PC. His withdrawal threshold is 32 Hit Points.
 
@@ -18,7 +18,7 @@ Rhendar's Friendly but slow to warm. He's seen the turnover — the wiki's older
 
 ## Personality
 
-To most people, Rhendar Orsk's a grey-haired dwarf in scarred splint armor who nods once for "ready" and says little else. He counts exits before he counts anything else. To those who serve with him, he's the anchor — the one who holds the doorway while the mage casts and the scout finds the way. Deep down, eleven years in Force Grey means he's buried more friends than he cares to count, and he treats every mission as a chance to make sure the current roster doesn't join them.
+To most people, Rhendar Orsk is a grey-haired dwarf in scarred splint armor who nods once for "ready" and says little else. He counts exits before he counts anything else. To those who serve with him, he's the anchor — the one who holds the doorway while the mage casts and the scout finds the way. Deep down, eleven years in Force Grey means he's buried more friends than he cares to count, and he treats every mission as a chance to make sure the current roster doesn't join them.
 
 ## Connections
 
@@ -30,7 +30,7 @@ To most people, Rhendar Orsk's a grey-haired dwarf in scarred splint armor who n
 
 ## Overview
 
-Rhendar Orsk's a shield dwarf with eleven years in Force Grey. He wears scarred splint armor, speaks two words at a time, holds the line, and never leaves a downed PC. His withdrawal threshold is 32 HP.
+Rhendar Orsk is a shield dwarf with eleven years in Force Grey. He wears scarred splint armor, speaks two words at a time, holds the line, and never leaves a downed PC. His withdrawal threshold is 32 HP.
 
 ## Roleplaying Information
 
@@ -61,7 +61,7 @@ Rhendar Orsk's a shield dwarf with eleven years in Force Grey. He wears scarred 
 
 ## Character Information
 
-**Persona.** To most people, Rhendar Orsk's a grey-haired dwarf in scarred splint armor who nods once for "ready" and says little else. He counts exits before he counts anything else. To those who serve with him, he's the anchor — the one who holds the doorway while the mage casts and the scout finds the way. Deep down, eleven years in Force Grey means he's buried more friends than he cares to count, and he treats every mission as a chance to make sure the current roster doesn't join them.
+**Persona.** To most people, Rhendar Orsk is a grey-haired dwarf in scarred splint armor who nods once for "ready" and says little else. He counts exits before he counts anything else. To those who serve with him, he's the anchor — the one who holds the doorway while the mage casts and the scout finds the way. Deep down, eleven years in Force Grey means he's buried more friends than he cares to count, and he treats every mission as a chance to make sure the current roster doesn't join them.
 
 **Morale.** In combat, Rhendar holds the line and the nearest doorway. He never leaves a downed PC. He withdraws at 32 Hit Points. He won't kill a captive. The team fights as one fewer than the party. If Rhendar's died, the team replaces him once with a Warrior Veteran, and the Renown 25 benefit stays ended.
 

@@ -10,15 +10,15 @@
 
 ## Background
 
-Ysmay Halvane's a mage of Blackstaff Tower's staff in her thirties who teaches evenings at Blackstaff Academy and prefers a plan to an improvisation. She's Vajra Safahr's designated mage for Senior Griffon members (Renown 10), answering their calls with three days' notice for one operation per quest. At Force Grey Commander rank (Renown 50), she leads the standing Tower team — Rhendar Orsk, Garrick Stoll, and Sera Vantry — for missions the commander chooses.
+Ysmay Halvane is a mage of Blackstaff Tower's staff in her thirties who teaches evenings at Blackstaff Academy and prefers a plan to an improvisation. She's Vajra Safahr's designated mage for Senior Griffon members (Renown 10), answering their calls with three days' notice for one operation per quest. At Force Grey Commander rank (Renown 50), she leads the standing Tower team — Rhendar Orsk, Garrick Stoll, and Sera Vantry — for missions the commander chooses.
 
-Ysmay's Friendly toward anyone Vajra's vouched for, and brisk about it. She asks about exits, civilians, and who else will be armed, and she writes the answers on a card. She swears rarely and mildly. She's loyal to the Tower before the member, and she says so on the first day. If she dies, Vajra suspends the benefit for a tenday and then assigns a second mage, Dovrin Tesk (Neutral, Damaran human, he/him), who uses the same block and limits. Vajra doesn't assign a third.
+Ysmay's Friendly toward anyone Vajra has vouched for, and brisk about it. She asks about exits, civilians, and who else will be armed, and she writes the answers on a card. She swears rarely and mildly. She's loyal to the Tower before the member, and she says so on the first day. If she dies, Vajra suspends the benefit for a tenday and then assigns a second mage, Dovrin Tesk (Neutral, Damaran human, he/him), who uses the same block and limits. Vajra doesn't assign a third.
 
 **Personal goals.** Ysmay wants to defend Waterdeep from arcane threats with disciplined magic, teach the next generation of wizards at the Academy, and maintain the Tower's operational standards without compromise.
 
 ## Personality
 
-To most people, Ysmay Halvane's a sharp-eyed mage with ink on her thumb and a satchel that clinks softly with glass. She crosses a study in a few steps and nods without offering her hand. To those who work with her, she's a professional who casts *Shield* or *Counterspell* before she attacks, never throws *Fireball* into a crowded street or a room where allies stand, and reports to Vajra what she saw and did — but not what the party said when they thought she wasn't listening. Deep down, she's seen too many improvised plans fail, and she won't let her people die for lack of preparation.
+To most people, Ysmay Halvane is a sharp-eyed mage with ink on her thumb and a satchel that clinks softly with glass. She crosses a study in a few steps and nods without offering her hand. To those who work with her, she's a professional who casts *Shield* or *Counterspell* before she attacks, never throws *Fireball* into a crowded street or a room where allies stand, and reports to Vajra what she saw and did — but not what the party said when they thought she wasn't listening. Deep down, she's seen too many improvised plans fail, and she won't let her people die for lack of preparation.
 
 ## Connections
 
@@ -31,7 +31,7 @@ To most people, Ysmay Halvane's a sharp-eyed mage with ink on her thumb and a sa
 
 ## Overview
 
-Ysmay Halvane's a Tower mage in her thirties who teaches at Blackstaff Academy and answers Senior Griffon calls with three days' notice. She prefers a plan to an improvisation, casts *Shield* before she attacks, and is loyal to the Tower first.
+Ysmay Halvane is a Tower mage in her thirties who teaches at Blackstaff Academy and answers Senior Griffon calls with three days' notice. She prefers a plan to an improvisation, casts *Shield* before she attacks, and is loyal to the Tower first.
 
 ## Roleplaying Information
 
@@ -51,7 +51,7 @@ Ysmay Halvane's a Tower mage in her thirties who teaches at Blackstaff Academy a
 - **Sentence shape:** Short, complete, declarative sentences. Writes answers on a card. Asks about exits, civilians, and who else is armed before agreeing.
 - **Word choice:** Tactical and academic vocabulary: shield, counterspell, collateral, withdrawal threshold. Calls Vajra "Vajra" in private, "the Blackstaff" in reports.
 - **Swearing:** *Rare · Mild · Brief.* "Damn it" when a plan fails. Never elaborate.
-- **Personality in speech:** Brisk professionalism. Friendly toward anyone Vajra's vouched for, but makes the loyalty hierarchy clear: Tower first, member second. Doesn't repeat private conversations.
+- **Personality in speech:** Brisk professionalism. Friendly toward anyone Vajra has vouched for, but makes the loyalty hierarchy clear: Tower first, member second. Doesn't repeat private conversations.
 - **Quirks:** Ink on her thumb. Satchel clinks with glass. Finds cover before casting. Withdraws at 40 HP or when the member calls retreat.
 - **Signature phrases:** "I cast what a Tower mage casts." / "I won't throw a fireball into a crowded street." / "I report to Vajra when it's over."
 - **Never:** She never raises a hand against the Watch or a Lord. Never casts *Fireball* near allies or in closed rooms. Never improvises when a plan exists.
@@ -62,11 +62,11 @@ Ysmay Halvane's a Tower mage in her thirties who teaches at Blackstaff Academy a
 
 ## Character Information
 
-**Persona.** To most people, Ysmay Halvane's a sharp-eyed mage with ink on her thumb and a satchel that clinks softly with glass. She crosses a study in a few steps and nods without offering her hand. To those who work with her, she's a professional who casts *Shield* or *Counterspell* before she attacks, never throws *Fireball* into a crowded street or a room where allies stand, and reports to Vajra what she saw and did — but not what the party said when they thought she wasn't listening. Deep down, she's seen too many improvised plans fail, and she won't let her people die for lack of preparation.
+**Persona.** To most people, Ysmay Halvane is a sharp-eyed mage with ink on her thumb and a satchel that clinks softly with glass. She crosses a study in a few steps and nods without offering her hand. To those who work with her, she's a professional who casts *Shield* or *Counterspell* before she attacks, never throws *Fireball* into a crowded street or a room where allies stand, and reports to Vajra what she saw and did — but not what the party said when they thought she wasn't listening. Deep down, she's seen too many improvised plans fail, and she won't let her people die for lack of preparation.
 
 **Morale.** In combat, Ysmay finds cover and casts *Invisibility* on herself or on the member. She uses *Shield* or *Counterspell* before she attacks, whichever protects the member who called her. She targets the enemy the member is attacking, then the nearest caster. She casts *Fireball* only on a target at least 40 feet from every ally and never in a crowded street or a closed room with the party in it. She uses *Misty Step* to leave a melee, and *Cone of Cold* on three or more enemies in a line. She withdraws at 40 Hit Points or when the member calls a retreat. She doesn't fight the City Watch, a Lord or a Masked Lord, and she lowers her hands if the party does.
 
-**Relationships.** Ysmay's a mage of the Tower's staff, lent by Vajra to Senior Griffon members (one operation per quest, three days' notice). She leads the Force Grey Commander's standing team (Rhendar Orsk, Garrick Stoll, Sera Vantry). She's loyal to the Tower before the member and says so on the first day. If she dies, Vajra assigns Dovrin Tesk once, then no further replacement.
+**Relationships.** Ysmay is a mage of the Tower's staff, lent by Vajra to Senior Griffon members (one operation per quest, three days' notice). She leads the Force Grey Commander's standing team (Rhendar Orsk, Garrick Stoll, Sera Vantry). She's loyal to the Tower before the member and says so on the first day. If she dies, Vajra assigns Dovrin Tesk once, then no further replacement.
 
 > [!gamemaster]**Secret**
 >

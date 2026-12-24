@@ -11,7 +11,7 @@
 
 ## Background
 
-Tashlyn Yafeera's a Calishite woman, born to a well-off family in Calimshan, and the published adventure credits her with an unfettered sense of superiority and a dislike of backing down from a fight (*Dragon Heist*, 5e). The wiki adds that her family was well known in that southern land (Forgotten Realms Wiki, *Tashlyn Yafeera*, 5e) `[research: wiki only]`. She respects anyone who can best her in melee combat (*Dragon Heist*, 5e).
+Tashlyn Yafeera is a Calishite woman, born to a well-off family in Calimshan, and the published adventure credits her with an unfettered sense of superiority and a dislike of backing down from a fight (*Dragon Heist*, 5e). The wiki adds that her family was well known in that southern land (Forgotten Realms Wiki, *Tashlyn Yafeera*, 5e) `[research: wiki only]`. She respects anyone who can best her in melee combat (*Dragon Heist*, 5e).
 
 Tashlyn grew up in her family's house with a private sword master, a retired sellsword whom her father hired to train her cousins, and she was the only one of them who kept coming back to the yard `[design]`. She had beaten every cousin by fifteen, and then the old sellsword beat her in front of the whole family and told her afterward that she had been winning on temper alone `[design]`. Her family expected her to keep the accounts of the caravans that made its money, and as a young woman she took a contract guarding one of those caravans north and didn't go back `[design]`. Nobody in the house has written to her since, and she hasn't written to them `[design]`.
 
@@ -27,7 +27,7 @@ On Ches 1, 1492 DR Tashlyn keeps her post at the South Gate and speaks for the c
 
 ## Personality
 
-To most people at the South Gate, Tashlyn's a compact, precise Calishite woman who stands behind a dwarf magister and carries a captain's rank in the City Guard. Her temper's quick, and people take her for impulsive until they see how exactly she fights.
+To most people at the South Gate, Tashlyn is a compact, precise Calishite woman who stands behind a dwarf magister and carries a captain's rank in the City Guard. Her temper is quick, and people take her for impulsive until they see how exactly she fights.
 
 She states her own excellence as a fact and doesn't repeat an instruction. When she's angry her voice drops and speeds up, and she gets shorter with everyone. Praise from her is rare and comes out as a single flat word, "Adequate", and she means it as the highest she gives. She never sits during a briefing.
 
@@ -48,7 +48,7 @@ She respects anyone who can beat her in melee and despises everyone else, and sh
 
 ## Overview
 
-Tashlyn Yafeera's a Calishite woman who serves as bodyguard to a dwarf magister at the South Gate. She holds the rank of captain in the City Guard and watches the traffic that passes through the gate. She's compact and precise, and her temper's quick enough that people take her for impulsive.
+Tashlyn Yafeera is a Calishite woman who serves as bodyguard to a dwarf magister at the South Gate. She holds the rank of captain in the City Guard and watches the traffic that passes through the gate. She's compact and precise, and her temper is quick enough that people take her for impulsive.
 
 ## Roleplaying Information
 
@@ -79,11 +79,11 @@ Tashlyn Yafeera's a Calishite woman who serves as bodyguard to a dwarf magister 
 
 ## Character Information
 
-**Persona.** To the world, Tashlyn's the Master of Arms and Mercenaries, a Calishite bodyguard to a dwarf magister at the South Gate who ensures her associates can come and go freely. To those she trusts, she's born to a well-off Calishite family with an unfettered sense of superiority, quick to anger, and unwilling to back down from a fight. Deep down, she respects anyone who can best her in melee and despises everyone else.
+**Persona.** To the world, Tashlyn is the Master of Arms and Mercenaries, a Calishite bodyguard to a dwarf magister at the South Gate who ensures her associates can come and go freely. To those she trusts, she's born to a well-off Calishite family with an unfettered sense of superiority, quick to anger, and unwilling to back down from a fight. Deep down, she respects anyone who can best her in melee and despises everyone else.
 
 **Morale.** In a fight, Tashlyn closes distance and stays there. Retreat offends her. Only a fight she's clearly losing will make her disengage, and she'll remember the face of whoever forced her to run.
 
-**Relationships.** Tashlyn's the Doom Raiders' Master of Arms and Mercenaries, the secondary faction contact who speaks for the cell whenever Davil is unavailable, and a leader who uses fewer words than Davil and expects more inference.
+**Relationships.** Tashlyn is the Doom Raiders' Master of Arms and Mercenaries, the secondary faction contact who speaks for the cell whenever Davil is unavailable, and a leader who uses fewer words than Davil and expects more inference.
 
 > [!gamemaster]**Secret**
 >

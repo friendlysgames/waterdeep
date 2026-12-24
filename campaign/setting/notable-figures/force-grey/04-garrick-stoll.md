@@ -10,7 +10,7 @@
 
 ## Background
 
-Garrick Stoll's a former Watch sergeant on Blackstaff Tower's rolls who counts exits before he counts anything else. He came to Force Grey from the Watch — past tense, deliberate — and speaks in the short, procedural sentences of a man who wrote reports for years and learned that words on paper outlast the moment. He's Friendly and slow to speak, never raises his voice, and swears dryly and seldom.
+Garrick Stoll is a former Watch sergeant on Blackstaff Tower's rolls who counts exits before he counts anything else. He came to Force Grey from the Watch — past tense, deliberate — and speaks in the short, procedural sentences of a man who wrote reports for years and learned that words on paper outlast the moment. He's Friendly and slow to speak, never raises his voice, and swears dryly and seldom.
 
 At Force Grey Commander rank (Renown 50), he serves on the standing Tower team under Ysmay Halvane's lead, alongside Rhendar Orsk and Sera Vantry. He holds the nearest doorway in combat. His withdrawal threshold is 32 Hit Points. He won't strike the Watch or anyone who has dropped a weapon, and he says so before anyone asks.
 
@@ -18,7 +18,7 @@ At Force Grey Commander rank (Renown 50), he serves on the standing Tower team u
 
 ## Personality
 
-To most people, Garrick Stoll's a flat-voiced human in Tower-issue armor who answers the question asked and no more. He talks in the cadence of a written report. To those who serve with him, he's the one who secures the exits — the procedural mind that Ysmay's magic and Rhendar's line depend on. Deep down, he left the Watch for reasons he won't discuss, and he treats every Force Grey mission as proof that the Tower's way works where the Watch's didn't.
+To most people, Garrick Stoll is a flat-voiced human in Tower-issue armor who answers the question asked and no more. He talks in the cadence of a written report. To those who serve with him, he's the one who secures the exits — the procedural mind that Ysmay's magic and Rhendar's line depend on. Deep down, he left the Watch for reasons he won't discuss, and he treats every Force Grey mission as proof that the Tower's way works where the Watch's didn't.
 
 ## Connections
 
@@ -30,7 +30,7 @@ To most people, Garrick Stoll's a flat-voiced human in Tower-issue armor who ans
 
 ## Overview
 
-Garrick Stoll's a former Watch sergeant on the Tower's rolls who counts exits before he counts anything else. He's Friendly, procedural, and won't strike the Watch or a surrendered foe. His withdrawal threshold is 32 HP.
+Garrick Stoll is a former Watch sergeant on the Tower's rolls who counts exits before he counts anything else. He's Friendly, procedural, and won't strike the Watch or a surrendered foe. His withdrawal threshold is 32 HP.
 
 ## Roleplaying Information
 
@@ -61,7 +61,7 @@ Garrick Stoll's a former Watch sergeant on the Tower's rolls who counts exits be
 
 ## Character Information
 
-**Persona.** To most people, Garrick Stoll's a flat-voiced human in Tower-issue armor who answers the question asked and no more. He talks in the cadence of a written report. To those who serve with him, he's the one who secures the exits — the procedural mind that Ysmay's magic and Rhendar's line depend on. Deep down, he left the Watch for reasons he won't discuss, and he treats every Force Grey mission as proof that the Tower's way works where the Watch's didn't.
+**Persona.** To most people, Garrick Stoll is a flat-voiced human in Tower-issue armor who answers the question asked and no more. He talks in the cadence of a written report. To those who serve with him, he's the one who secures the exits — the procedural mind that Ysmay's magic and Rhendar's line depend on. Deep down, he left the Watch for reasons he won't discuss, and he treats every Force Grey mission as proof that the Tower's way works where the Watch's didn't.
 
 **Morale.** In combat, Garrick holds the nearest doorway alongside Rhendar. He never leaves a downed PC. He withdraws at 32 Hit Points. He won't strike the Watch or anyone who has dropped a weapon. The team fights as one fewer than the party.
 

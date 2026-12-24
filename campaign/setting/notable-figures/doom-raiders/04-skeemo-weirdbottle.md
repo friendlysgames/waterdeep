@@ -11,7 +11,7 @@
 
 ## Background
 
-Skeemo Weirdbottle's a rock gnome who works as an alchemist and a wizard, and he speaks Common, Draconic, Dwarvish and Elvish (Forgotten Realms Wiki, *Skeemo Weirdbottle*, 5e) `[research: wiki only]`. He was once an adventurer, and he joined the Zhentarim together with the companions he adventured with (same page, citing *Dragon Heist*, 5e) `[research: wiki only]`. He adventured with Davil Starsong, Istrid Horn, Tashlyn Yafeera and Ziraj the Hunter, who made a trade of plundering the lairs of liches (*Dragon Heist*, 5e; **The Zhentarim (Doom Raiders)**).
+Skeemo Weirdbottle is a rock gnome who works as an alchemist and a wizard, and he speaks Common, Draconic, Dwarvish and Elvish (Forgotten Realms Wiki, *Skeemo Weirdbottle*, 5e) `[research: wiki only]`. He was once an adventurer, and he joined the Zhentarim together with the companions he adventured with (same page, citing *Dragon Heist*, 5e) `[research: wiki only]`. He adventured with Davil Starsong, Istrid Horn, Tashlyn Yafeera and Ziraj the Hunter, who made a trade of plundering the lairs of liches (*Dragon Heist*, 5e; **The Zhentarim (Doom Raiders)**).
 
 Skeemo grew up in a rock gnome warren in the hills, in a family that repaired clocks and music boxes `[design]`. As a boy he was apprenticed to an elderly gnome alchemist, who taught him to weigh a reagent twice and to write the price of every ingredient beside its recipe `[design]`. She had sold her formulas to a guild wizard for a fraction of their worth, because she had never put a price on them herself, and she died in a rented room with a shelf of unpaid reagents `[design]`. Skeemo paid a gravedigger out of his first earnings and couldn't afford a stone, and he has kept her formula book ever since `[design]`. He decided then that nobody who dealt with him would ever be vague about the cost `[design]`.
 
@@ -27,7 +27,7 @@ By 1492 DR he keeps the shop, hears the trade gossip across his counter and file
 
 ## Personality
 
-To most people who deal with him, Skeemo Weirdbottle's the small, tidy gnome behind the counter of Weirdbottle's Concoctions, who adjusts his spectacles before he answers a question. He's pleasant to every customer and names the exact price of everything, down to the copper. He corrects small errors in what people tell him, and his sympathy comes a beat too late.
+To most people who deal with him, Skeemo Weirdbottle is the small, tidy gnome behind the counter of Weirdbottle's Concoctions, who adjusts his spectacles before he answers a question. He's pleasant to every customer and names the exact price of everything, down to the copper. He corrects small errors in what people tell him, and his sympathy comes a beat too late.
 
 He says "we" about the Doom Raiders with some care, and he likes to ask who told a customer to come in. He hears a great deal of trade gossip across his counter and remembers it, and he's proud of his alchemy and of the accuracy of his measures. He never raises his voice, never swears and never shows grief.
 
@@ -44,7 +44,7 @@ He says "we" about the Doom Raiders with some care, and he likes to ask who told
 
 ## Overview
 
-Skeemo Weirdbottle's a rock gnome who runs Weirdbottle's Concoctions, a cramped potion shop on a Trades Ward side street. Most of his potions and elixirs are nonmagical, and adventurers can buy discounted potions and poisons from him. He's the Doom Raiders' Master of Magic, and customers find him exact about prices and pleasant to deal with.
+Skeemo Weirdbottle is a rock gnome who runs Weirdbottle's Concoctions, a cramped potion shop on a Trades Ward side street. Most of his potions and elixirs are nonmagical, and adventurers can buy discounted potions and poisons from him. He's the Doom Raiders' Master of Magic, and customers find him exact about prices and pleasant to deal with.
 
 ## Roleplaying Information
 
@@ -75,11 +75,11 @@ Skeemo Weirdbottle's a rock gnome who runs Weirdbottle's Concoctions, a cramped 
 
 ## Character Information
 
-**Persona.** To the world, Skeemo's the Doom Raiders' Master of Magic, running Weirdbottle's Concoctions in the Trades Ward. To those he trusts, he's small, precise, and pleasant in a way that has no warmth in it. Deep down, he's a traitor, bought by Manshoon with rare components and Watch-inspection protection, messaging both sides by paper bird.
+**Persona.** To the world, Skeemo is the Doom Raiders' Master of Magic, running Weirdbottle's Concoctions in the Trades Ward. To those he trusts, he's small, precise, and pleasant in a way that has no warmth in it. Deep down, he's a traitor, bought by Manshoon with rare components and Watch-inspection protection, messaging both sides by paper bird.
 
 **Morale.** In a fight, Skeemo would use magic to escape rather than confront. If cornered, he'll trade information for his life, switching loyalties to whoever holds the knife. He has no side; he has interests.
 
-**Relationships.** Skeemo's the Doom Raiders' Master of Magic, a traitor feeding intelligence to Manshoon's cell and House Gralhund, and a colleague Davil was fond of, which Davil doesn't say aloud.
+**Relationships.** Skeemo is the Doom Raiders' Master of Magic, a traitor feeding intelligence to Manshoon's cell and House Gralhund, and a colleague Davil was fond of, which Davil doesn't say aloud.
 
 > [!gamemaster]**Secret**
 >

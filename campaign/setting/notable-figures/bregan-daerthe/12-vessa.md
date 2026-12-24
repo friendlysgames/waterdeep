@@ -13,7 +13,7 @@
 
 ## Background
 
-Vessa's a doppelganger who works for Jarlaxle Baenre as an operative of Bregan D'aerthe, and in Waterdeep she passes as a human noblewoman in the Cassalanter social circle (**Bregan D'aerthe**, Organizations). Her full name is Lymeria Lhaurilstar, and she uses Vessa as the name of her cover. She's an operative and not a member, because Jarlaxle counts none of his non-drow operatives as members (**Bregan D'aerthe**, Organizations).
+Vessa is a doppelganger who works for Jarlaxle Baenre as an operative of Bregan D'aerthe, and in Waterdeep she passes as a human noblewoman in the Cassalanter social circle (**Bregan D'aerthe**, Organizations). Her full name is Lymeria Lhaurilstar, and she uses Vessa as the name of her cover. She's an operative and not a member, because Jarlaxle counts none of his non-drow operatives as members (**Bregan D'aerthe**, Organizations).
 
 Vessa was born into a small band of doppelgangers who lived among the poor of a trading town on the Sword Coast `[design]`. As a child she learned that a face nobody looked at twice kept her out of every ledger the town kept, and she learned to catch what the people around her were thinking before they spoke `[design]`. She lived on what she could carry out of houses where she was taken for a new maid `[design]`.
 
@@ -31,9 +31,9 @@ Vessa keeps her cover by being the guest who remembers everyone's name and can't
 
 ## Personality
 
-To most people at the Cassalanters' dinners, Vessa's a noblewoman who's been coming for months and who knows every guest by name. She calls everyone darling, trades gossip about who was seen with whom, and says, as half the circle does, that the family's too perfect to be true.
+To most people at the Cassalanters' dinners, Vessa is a noblewoman who's been coming for months and who knows every guest by name. She calls everyone darling, trades gossip about who was seen with whom, and says, as half the circle does, that the family is too perfect to be true.
 
-She has no relatives in the city and no town house that anyone's visited `[design]`. Some guests find her mysterious, because she seems to know more about them than they remember telling her. She turns down any invitation to look at the lower floors of the villa `[design]`.
+She has no relatives in the city and no town house that anyone has visited `[design]`. Some guests find her mysterious, because she seems to know more about them than they remember telling her. She turns down any invitation to look at the lower floors of the villa `[design]`.
 
 ## Connections
 
@@ -45,7 +45,7 @@ She has no relatives in the city and no town house that anyone's visited `[desig
 
 ## Overview
 
-Vessa's a noblewoman who's attended the Cassalanters' dinners and galas for months. She knows every guest by name and calls everyone darling. Some guests find her mysterious, because she seems to know more about them than they remember telling her.
+Vessa is a noblewoman who's attended the Cassalanters' dinners and galas for months. She knows every guest by name and calls everyone darling. Some guests find her mysterious, because she seems to know more about them than they remember telling her.
 
 ## Roleplaying Information
 
@@ -78,7 +78,7 @@ Vessa's a noblewoman who's attended the Cassalanters' dinners and galas for mont
 
 **Persona.** To the world, "Vessa" is a noblewoman circulating through the Cassalanter banquet hall with the ease of someone who's been attending these events for months, which she has. To a member of Bregan D'aerthe who approaches her, she provides a brief unambiguous signal — a flash of gray features, a knowing look — before returning to the social performance; to everyone else, she's a mysterious woman who seems to know too much. Deep down, she's been doing this long enough that she has to think before remembering what her own face looks like, and has decided this is probably fine.
 
-**Morale.** Vessa doesn't fight in the villa under any circumstances — her cover's the asset and she won't burn it. Exposed or cornered, she uses her read thoughts ability to identify what to say to exit the situation, and then says it. She won't enter the temple below the villa under any circumstances.
+**Morale.** Vessa doesn't fight in the villa under any circumstances — her cover is the asset and she won't burn it. Exposed or cornered, she uses her read thoughts ability to identify what to say to exit the situation, and then says it. She won't enter the temple below the villa under any circumstances.
 
 **Relationships.** Vessa (full name Lymeria Lhaurilstar) is a Bregan D'aerthe doppelganger operative embedded in the Cassalanter social scene under a permanent human cover, Jarlaxle's primary intelligence source on the Cassalanters, and a useful ally to any member of Bregan D'aerthe who reaches her at a Cassalanter event (distraction and cover stories).
 
@@ -86,7 +86,7 @@ Vessa's a noblewoman who's attended the Cassalanters' dinners and galas for mont
 >
 > - **What she is:** Vessa is a doppelganger, and "Vessa" is the human cover she wears in the Cassalanter circle. She shows her real features only to a member of Bregan D'aerthe who approaches her, and to no one else in the circle.
 > - **The pact:** She read the Cassalanters' pact and the contract on their children in the family's own thoughts. She reports it only to Jarlaxle, who's the one outsider who knows, and she never says it aloud to anyone else. Jarlaxle tells no member of Bregan D'aerthe who hasn't worked it out.
-> - **Where she won't go:** She won't enter the temple below the villa and won't fight in the villa. Her cover's never reached the Converted Windmill.
+> - **Where she won't go:** She won't enter the temple below the villa and won't fight in the villa. Her cover has never reached the Converted Windmill.
 > - **Who knows:** Nobody outside the household and the cult knows the pact except Jarlaxle, through Vessa. Few people know that she's a doppelganger, and the rest of the circle takes her for a noblewoman.
 
 **Tone:** Plain and procedural in the GM text, with a light society manner in Personality and the Overview. The narrator says only what a guest at the dinners would see, and the Overview gives no hint of what she is.
