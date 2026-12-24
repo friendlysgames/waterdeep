@@ -23,10 +23,10 @@ The people who run, police and quietly finance Waterdeep. Each speaks for an ins
 ---
 
 ### Barnibus Blastwind
-*A brilliant, awkward magistrate who can only speak in depositions.*
+*A brilliant, awkward investigator who can only speak in depositions.*
 
 - **Sound:** A precise, slightly nasal voice, dry as paper, that rises in pitch when he is uncomfortable, which is often.
-- **Sentence shape:** Long, formal, footnoted sentences with numbered points and qualifications. This is a deliberate break from `ember-voice` speech. He never contracts, and he answers casual questions as if under oath.
+- **Sentence shape:** Long, formal, footnoted sentences with numbered points and qualifications. He never contracts, and he answers casual questions as if under oath.
 - **Word choice:** Forensic and legal: "the evidence indicates", "residual evocation", "the deceased", "in the first instance". He calls people by full name and title and calls Cromley "Sergeant".
 - **Swearing:** *Never · Plain · n/a.* Never. He is appalled by violence, and profanity is its little cousin.
 - **Personality in speech:** Methodical satisfaction and social discomfort. He guards his conclusions until he is sure, then delivers them all at once. Reluctant admiration for people who can talk to strangers comes out as awkward thanks.
@@ -34,8 +34,8 @@ The people who run, police and quietly finance Waterdeep. Each speaks for an ins
 - **Signature phrases:** "Firstly." / "The evidence indicates…" / "Sergeant, would you explain to them what I mean?"
 - **Never:** He never guesses aloud, never threatens, and never uses his magic to harm anyone.
 - **Sample lines:**
-  - *Greeting:* "Barnibus Blastwind, Watchful Order of Magists and Protectors. I have some questions. Firstly, your whereabouts at the time of the detonation."
-  - *Business:* "The residual evocation indicates a necklace of fireballs, detonated at close range, in the first instance by accident."
+  - *Greeting:* "Barnibus Blastwind, Watchful Order of Magists and Protectors. I have some questions. Firstly, your whereabouts at the time in question."
+  - *Business:* "The residual evocation indicates a single casting at close range, in the first instance by accident."
   - *Under pressure:* "I will not fight. I will, however, testify against every one of you. Sergeant?"
 
 ---
