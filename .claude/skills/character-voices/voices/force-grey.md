@@ -15,7 +15,7 @@
 - **Never:** She never discusses what's in the Blackstaff, never asks for sympathy, and never lets anyone see her doubt herself.
 - **Sample lines:**
   - *Greeting (Sending):* "Blackstaff here. Rogue construct, Castle Ward, two hours ago. You are closest. Contain it, do not destroy it. Report to Blackstaff Tower by dusk tonight."
-  - *Business:* "I need it done quietly and I need it done tonight. Can you do that, or do I send someone who can?"
+  - *Business:* "I need it kept quiet and I need it done tonight. Can you do that, or do I send someone who can?"
   - *Under pressure:* "Down! Stay down. I've got it. I said I've got it."
 
 ---
