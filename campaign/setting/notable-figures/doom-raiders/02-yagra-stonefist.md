@@ -11,7 +11,7 @@
 
 ## Background
 
-Yagra Stonefist's a half-orc mercenary who lives in Waterdeep (Forgotten Realms Wiki, *Yagra Stonefist*, 5e) `[research: wiki only]`. The published adventure calls her a Black Network mercenary who is paid to protect Davil Starsong, and it says that she finds the job boring and passes the time by challenging adventurers to arm-wrestle (*Dragon Heist*, 5e). She's not one of the five Doom Raiders who joined the Zhentarim in the late 1480s DR, and Davil says that she came along later, once she had given the cell good reason to keep her (**The Zhentarim (Doom Raiders)**; the Doom Raiders First Meeting event).
+Yagra Stonefist is a half-orc mercenary who lives in Waterdeep (Forgotten Realms Wiki, *Yagra Stonefist*, 5e) `[research: wiki only]`. The published adventure calls her a Black Network mercenary who is paid to protect Davil Starsong, and it says that she finds the job boring and passes the time by challenging adventurers to arm-wrestle (*Dragon Heist*, 5e). She's not one of the five Doom Raiders who joined the Zhentarim in the late 1480s DR, and Davil says that she came along later, once she had given the cell good reason to keep her (**The Zhentarim (Doom Raiders)**; the Doom Raiders First Meeting event).
 
 Yagra grew up in an orc camp in the foothills of the Sword Mountains, the daughter of an orc father and a human mother `[design]`. She grew up settling quarrels by arm-wrestling, as the camp did, and she was beating grown hunters at it before she had finished growing `[design]`. She learned there that someone who loses a fair contest and isn't laughed at will shake her hand afterward, and she has run her own contests that way since `[design]`.
 
@@ -25,7 +25,7 @@ By 1492 DR Yagra works the bar at the Yawning Portal from sundown until closing,
 
 ## Personality
 
-To most people at the Yawning Portal, Yagra's seven feet of half-orc with purplish-grey skin, tousled black hair and shapely tusks. She wears a red jade pendant bearing the Zhentarim sigil openly, and she cracks her knuckles when she looks at a stranger.
+To most people at the Yawning Portal, Yagra is seven feet of half-orc with purplish-grey skin, tousled black hair and shapely tusks. She wears a red jade pendant bearing the Zhentarim sigil openly, and she cracks her knuckles when she looks at a stranger.
 
 She's loud, blunt and cheerful, and she swears in nearly every sentence without meaning anything by it. She takes words literally and misses sarcasm, and she calls people by what they are ("you, the tall one") until they've earned a name. She never lies to a friend, never flatters and never apologizes for winning.
 
@@ -43,7 +43,7 @@ She arm-wrestles patrons because she likes it and not to humiliate anyone, and a
 
 ## Overview
 
-Yagra Stonefist's a seven-foot half-orc who works the bar at the Yawning Portal. She wears a red jade pendant with the Zhentarim sigil openly and cracks her knuckles before she speaks to strangers. She greets newcomers by challenging them to arm-wrestle, and most people relax once they've lost to her. She's the bodyguard of Davil Starsong, the sun elf who holds court upstairs.
+Yagra Stonefist is a seven-foot half-orc who works the bar at the Yawning Portal. She wears a red jade pendant with the Zhentarim sigil openly and cracks her knuckles before she speaks to strangers. She greets newcomers by challenging them to arm-wrestle, and most people relax once they've lost to her. She's the bodyguard of Davil Starsong, the sun elf who holds court upstairs.
 
 ## Roleplaying Information
 
@@ -74,11 +74,11 @@ Yagra Stonefist's a seven-foot half-orc who works the bar at the Yawning Portal.
 
 ## Character Information
 
-**Persona.** To the world, Yagra's seven feet of purplish-grey half-orc wearing a red jade Zhentarim pendant openly, cracking her knuckles at the Yawning Portal bar. To those she trusts, she arm-wrestles patrons because people relax after losing to her. Deep down, she tells the story of the slaver ship she was on before the Doom Raiders found her like an old weather report, wanting nothing for the telling.
+**Persona.** To the world, Yagra is seven feet of purplish-grey half-orc wearing a red jade Zhentarim pendant openly, cracking her knuckles at the Yawning Portal bar. To those she trusts, she arm-wrestles patrons because people relax after losing to her. Deep down, she tells the story of the slaver ship she was on before the Doom Raiders found her like an old weather report, wanting nothing for the telling.
 
 **Morale.** In a fight, Yagra fights with her pride. She's disappointed if someone interferes in a fair fight, but she goes straight to any of her people who's in danger, in armor and at a run, at any hour of the night. She doesn't knock politely.
 
-**Relationships.** Yagra's Davil Starsong's bodyguard, a Doom Raiders operative who appears as a tavern bouncer candidate (the **Trollskull Manor** guide), a Yawning Portal regular, and the friend who knows the marks Ziraj the Hunter leaves when he's wounded.
+**Relationships.** Yagra is Davil Starsong's bodyguard, a Doom Raiders operative who appears as a tavern bouncer candidate (the **Trollskull Manor** guide), a Yawning Portal regular, and the friend who knows the marks Ziraj the Hunter leaves when he's wounded.
 
 **Tone:** Plain and procedural in the GM text, with a blunt, cheerful humor about the arm-wrestling and the knuckles in Personality and the Overview. The narrator tells her past as flatly as she does and doesn't pity her.
 

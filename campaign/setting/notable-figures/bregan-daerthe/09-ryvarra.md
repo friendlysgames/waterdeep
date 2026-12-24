@@ -13,7 +13,7 @@
 
 ## Background
 
-Ryvarra's a drow woman who sits on the observation balcony of the Yawning Portal in the guise of a Calimshan cloth merchant and catalogs who descends into Undermountain and who comes back (**Bregan D'aerthe**; **Castle Ward**). She reports what she sees to Jarlaxle (**Bregan D'aerthe**). Ryvarra's a woman among almost all male drow, and a female drow earns a place with Jarlaxle by decrying the matriarchy and convincing him that she'd be an asset (**Bregan D'aerthe's Long Road**). She presumably took that road `[research]`.
+Ryvarra is a drow woman who sits on the observation balcony of the Yawning Portal in the guise of a Calimshan cloth merchant and catalogs who descends into Undermountain and who comes back (**Bregan D'aerthe**; **Castle Ward**). She reports what she sees to Jarlaxle (**Bregan D'aerthe**). Ryvarra is a woman among almost all male drow, and a female drow earns a place with Jarlaxle by decrying the matriarchy and convincing him that she'd be an asset (**Bregan D'aerthe's Long Road**). She presumably took that road `[research]`.
 
 Ryvarra was born in a small house of Menzoberranzan whose wealth was spider-silk cloth, and she was set to the weaving halls as a girl `[design]`. Her mother was the head weaver and taught her how to weave, how to dye and how to judge a bolt by its weight `[design]`. When a bolt that the matron mother had ordered came off the loom with a flaw, the matron blamed her mother and sent her to the dye vats, where she died within the year `[design]`. Ryvarra left off her offerings to Lolth after that, and she speaks of the Spider Queen as the goddess her house served and never questioned `[design]`.
 
@@ -23,11 +23,11 @@ Jarlaxle's scouts watch a candidate for several days before anyone speaks to her
 
 On Ches 1, 1492 DR Ryvarra sits at her reserved table on the balcony, with the well in view and a full glass of wine in front of her.
 
-**Personal goals.** Ryvarra wants to finish a bolt of cloth in her mother's weave `[design]`. Her mother never wrote the pattern down, so Ryvarra rebuilds it from memory one thread count at a time, on a small frame that she works when she's alone `[design]`. She keeps a swatch of the unfinished weave in her sleeve and runs her thumb across it when nobody's looking `[design]`. She also wants a loom of her own and a shop with a window onto a street, where she sells cloth that she wove under her own name `[design]`. She's sold other people's silk for her cover and has never sold anything that she made herself `[design]`.
+**Personal goals.** Ryvarra wants to finish a bolt of cloth in her mother's weave `[design]`. Her mother never wrote the pattern down, so Ryvarra rebuilds it from memory one thread count at a time, on a small frame that she works when she's alone `[design]`. She keeps a swatch of the unfinished weave in her sleeve and runs her thumb across it when nobody is looking `[design]`. She also wants a loom of her own and a shop with a window onto a street, where she sells cloth that she wove under her own name `[design]`. She's sold other people's silk for her cover and has never sold anything that she made herself `[design]`.
 
 ## Personality
 
-To the regulars of the Yawning Portal, Ryvarra's a courteous Calimshan cloth merchant who sits out a long trade negotiation over a glass of wine. She talks about weaves and dyes and asks ordinary questions of anyone who stops at her table. Those who watch her closely see that she reads a room without being read, and that her interest sharpens when adventurers talk about what they found below.
+To the regulars of the Yawning Portal, Ryvarra is a courteous Calimshan cloth merchant who sits out a long trade negotiation over a glass of wine. She talks about weaves and dyes and asks ordinary questions of anyone who stops at her table. Those who watch her closely see that she reads a room without being read, and that her interest sharpens when adventurers talk about what they found below.
 
 ## Connections
 
@@ -38,7 +38,7 @@ To the regulars of the Yawning Portal, Ryvarra's a courteous Calimshan cloth mer
 
 ## Overview
 
-Ryvarra's a Calimshan cloth merchant who takes her evening wine at a reserved table in the Yawning Portal. Her table's on the balcony above the well, and she never drinks from the glass or takes a note. Her accent slips now and then in ways that a trained ear notices.
+Ryvarra is a Calimshan cloth merchant who takes her evening wine at a reserved table in the Yawning Portal. Her table is on the balcony above the well, and she never drinks from the glass or takes a note. Her accent slips now and then in ways that a trained ear notices.
 
 ## Roleplaying Information
 
@@ -69,15 +69,15 @@ Ryvarra's a Calimshan cloth merchant who takes her evening wine at a reserved ta
 
 ## Character Information
 
-**Persona.** To the world, Ryvarra's a Calimshan cloth merchant taking her evening wine at a reserved table while trade negotiations drag on. To those who observe carefully, she never drinks from the glass, never takes notes, and her Calimshan accent slips in ways a trained ear notices (DC 14 Insight). Deep down, she files intelligence reports to Jarlaxle on who descends into Undermountain and who comes back, and she flags the adventurers who look like long-term variables.
+**Persona.** To the world, Ryvarra is a Calimshan cloth merchant taking her evening wine at a reserved table while trade negotiations drag on. To those who observe carefully, she never drinks from the glass, never takes notes, and her Calimshan accent slips in ways a trained ear notices (DC 14 Insight). Deep down, she files intelligence reports to Jarlaxle on who descends into Undermountain and who comes back, and she flags the adventurers who look like long-term variables.
 
 **Morale.** Approached and questioned directly, Ryvarra excuses herself politely and doesn't return to that table. No evidence remains — her wine glass is full, her chair is straight, and no one at the adjacent tables can say what she looked like. Cornered or exposed, she fights with a drow's efficiency: targeted, fast, brutal, with every move aimed at an exit.
 
-**Relationships.** Ryvarra's a Bregan D'aerthe field observer stationed at the Yawning Portal to catalog Undermountain traffic, and an intelligence source for Jarlaxle's Waterdeep network.
+**Relationships.** Ryvarra is a Bregan D'aerthe field observer stationed at the Yawning Portal to catalog Undermountain traffic, and an intelligence source for Jarlaxle's Waterdeep network.
 
 > [!gamemaster]**Secret**
 >
-> - Ryvarra reports to Jarlaxle Baenre, and the cloth merchant's a cover. The tells are the untouched glass, the lack of notes and an accent that slips (DC 14 Insight).
+> - Ryvarra reports to Jarlaxle Baenre, and the cloth merchant is a cover. The tells are the untouched glass, the lack of notes and an accent that slips (DC 14 Insight).
 
 **Tone:** Plain and procedural in the GM text, with a dry, gentle humor about the untouched glass and the polite merchant's talk in Personality and the Overview. The narrator treats her patience and her mother's weave as real and doesn't mock them.
 
