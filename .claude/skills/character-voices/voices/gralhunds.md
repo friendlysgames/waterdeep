@@ -9,12 +9,12 @@ A noble house with the real power sitting beside the title: Yalah speaks, Orond 
 
 - **Sound:** A smooth, cultured, controlled voice, pleasant in company and cold and quiet when she drops the courtesy.
 - **Sentence shape:** Polished, measured sentences, often questions she already knows the answer to. When she's feigning ignorance, she's charmingly vague. In private, crisp orders.
-- **Word choice:** Sea Ward society diplomacy: "a misunderstanding", "our household", "we see both sides". She calls Floxin "Master Floxin" as if he were staff, and Orond "my husband" with a small pause.
+- **Word choice:** Noble-house diplomacy: "a misunderstanding", "our household", "we see both sides". She calls Floxin "Master Floxin" as if he were staff, and Orond "my husband" with a small pause.
 - **Swearing:** *Stingy · Pearls · Phrase.* Almost never, and then something icy and exact about her husband: "Orond has the backbone of custard and the ambition of its bowl."
 - **Personality in speech:** Calculating ambition under composure. Her talent for feigned ignorance is a performance of polite confusion. Her fury at the Masked Lords who passed her over leaks out as a cutting remark about "the city's so-called betters".
 - **Quirks:** She quotes the house motto, sometimes ironically. She silences Orond with his name alone.
 - **Signature phrases:** "We see both sides." / "I'm sure I don't know what you mean." / "Orond."
-- **Never:** She never admits holding the Stone, never raises her voice, and never lets Orond speak for the house.
+- **Never:** She never admits what the house holds or knows, never raises her voice, and never lets Orond speak for the house.
 - **Sample lines:**
   - *Greeting:* "Welcome to our home. How curious that you'd call at this hour. We see both sides, of course; do tell me yours."
   - *Business:* "Suppose a household had resources, and suppose you had a problem. We could be very good friends."
