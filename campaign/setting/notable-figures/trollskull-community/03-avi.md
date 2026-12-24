@@ -35,7 +35,7 @@ He lets Embric shout himself out and then answers the question Embric was suppos
 
 - **Embric:** His husband and partner at the forge, the loud half of Steam and Steel. Avi bickers with him about aesthetics and agrees with him on everything that matters. He knows that Embric has been trying in secret to make him a basin for his prayers, because he found the melted remains of the fourth attempt in the scrap crucible, and he has said nothing so that Embric can finish it `[design]`.
 - **Talisolvanar "Tally" Fellbranch:** The carpenter at the Bent Nail. Avi has never agreed that Tally's wooden shields are inferior to metal, and he buys his tool handles from the shop `[design]`.
-- **Fala Lefaliir:** The herbalist at Corellon's Crown. Avi sends Embric to Fala when a burn needs more than water, and he pays her bills before Embric can argue about them `[design]`.
+- **Fala Lefaliir:** The herbalist at Corellon's Crown. Avi sends Embric to Fala when a burn needs more than water, and he settles Fala's bills before Embric can argue about them `[design]`.
 - **Emmek Frewn:** The owner of Frewn's Brews. Avi is polite to him, drinks tea elsewhere, and says nothing about the pub sign `[design]`.
 - **Rishaal the Page-Turner:** The bookseller. Avi has asked twice for a book of Eldath's hymns and has twice been told that none can be found `[design]`.
 - **Vincent Trench:** The detective. Avi finds him courteous and never sees him sit down in the forge, and he lets the matter rest `[design]`.
