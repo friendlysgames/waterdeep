@@ -1,7 +1,5 @@
 # Tashlyn Yafeera
 
-> Structuring draft.
-
 > [!gamemaster]**Gamemaster's Summary**
 >
 > - *Calishite human fighter, lawful evil, she/her*. Stat block: **Swashbuckler**.
@@ -13,11 +11,11 @@
 
 ## Background
 
-Tashlyn Yafeera is a Calishite woman, born to a well-off family in Calimshan, and the published adventure credits her with an unfettered sense of superiority and a dislike of backing down from a fight (*Dragon Heist*, 5e). The wiki adds that her family was well known in that southern land (Forgotten Realms Wiki, *Tashlyn Yafeera*, 5e) `[research: wiki only]`. She respects anyone who can best her in melee combat (*Dragon Heist*, 5e).
+Tashlyn Yafeera's a Calishite woman, born to a well-off family in Calimshan, and the published adventure credits her with an unfettered sense of superiority and a dislike of backing down from a fight (*Dragon Heist*, 5e). The wiki adds that her family was well known in that southern land (Forgotten Realms Wiki, *Tashlyn Yafeera*, 5e) `[research: wiki only]`. She respects anyone who can best her in melee combat (*Dragon Heist*, 5e).
 
-Tashlyn grew up in her family's house with a private sword master, a retired sellsword whom her father hired to train her cousins, and she was the only one of them who kept coming back to the yard `[design]`. She had beaten every cousin by fifteen, and then the old sellsword beat her in front of the whole family and told her afterward that she had been winning on temper alone `[design]`. Her family expected her to keep the accounts of the caravans that made its money, and as a young woman she took a contract guarding one of those caravans north and did not go back `[design]`. Nobody in the house has written to her since, and she has not written to them `[design]`.
+Tashlyn grew up in her family's house with a private sword master, a retired sellsword whom her father hired to train her cousins, and she was the only one of them who kept coming back to the yard `[design]`. She had beaten every cousin by fifteen, and then the old sellsword beat her in front of the whole family and told her afterward that she had been winning on temper alone `[design]`. Her family expected her to keep the accounts of the caravans that made its money, and as a young woman she took a contract guarding one of those caravans north and didn't go back `[design]`. Nobody in the house has written to her since, and she hasn't written to them `[design]`.
 
-She spent the next years as a hired sword on the trade roads, where she saw that the men who paid for steel armed their hirelings badly and replaced them when they died `[design]`. She then joined four other adventurers who plundered the lairs of liches, which some call "dooms" (*Dragon Heist*, 5e), and she was the one who went through the doors first `[design]`. She has followed Davil Starsong's lead since the first lair, where he talked the party out of a fight that she wanted, and everyone came out alive, and she has never told him that he was right `[design]`. In the third lair she reached the far end of a corridor and turned around to find that a hired porter had stayed behind to hold a stuck door for the rest of them `[design]`. Since that day she has not sent a hired sword to hold a door unless she stood at it with them, and she does not speak of the third lair `[design]`.
+She spent the next years as a hired sword on the trade roads, where she saw that the men who paid for steel armed their hirelings badly and replaced them when they died `[design]`. She then joined four other adventurers who plundered the lairs of liches, which some call "dooms" (*Dragon Heist*, 5e), and she was the one who went through the doors first `[design]`. She has followed Davil Starsong's lead since the first lair, where he talked the party out of a fight that she wanted, and everyone came out alive, and she has never told him that he was right `[design]`. In the third lair she reached the far end of a corridor and turned around to find that a hired porter had stayed behind to hold a stuck door for the rest of them `[design]`. Since that day she hasn't sent a hired sword to hold a door unless she stood at it with them, and she doesn't speak of the third lair `[design]`.
 
 Tashlyn was once an adventurer, and she decided with her companions to join the Zhentarim in the late 1480s (*Dragon Heist*, 5e; Forgotten Realms Wiki, *Tashlyn Yafeera*, 5e). She chose the Black Network because it paid its sellswords on the day it promised and kept an armory for them, and she thought that a company which did that could use someone who knew what bad steel costs `[design]`. She came to Waterdeep in 1489 DR with the other four, sent to establish a Zhentarim foothold, and no source names who sent them (**The Zhentarim (Doom Raiders)**, Organizations; Forgotten Realms Wiki, *Tashlyn Yafeera*, 5e). She holds the title of Master of Arms and Mercenaries, and in that role she provides armor, weapons and training to the sellswords on the Black Network's payroll (*Dragon Heist*, 5e).
 
@@ -25,15 +23,15 @@ Tashlyn serves as bodyguard to Vorondar Levelstone, a dwarf magister stationed a
 
 On Ches 1, 1492 DR Tashlyn keeps her post at the South Gate and speaks for the cell whenever Davil is unavailable (**The Zhentarim (Doom Raiders)**, Organizations). In the past year she has been developing sources inside the rival cell, and her intelligence on it is sharper than Davil's (**The Zhentarim (Doom Raiders)**, Organizations). Many of the sellswords that the rival cell hires are men whom she once armed or trained, and she asks them who is paying them and for what `[design]`. She believes that she would run the Doom Raiders better than Davil does, and she has never tried to take the cell from him `[design]`.
 
-**Personal goals.** Tashlyn wants a training yard of her own `[design]`. She has no wish to command a company. She wants a walled yard with a sand floor and racks of practice steel, where anyone who can pay in work is taught properly and nobody is sent out to die for a captain's contract `[design]`. She also wants a second bout with the sword master who beat her in her father's yard `[design]`. He was old when she left and may be dead, and she has not asked anyone, because she would rather go home to Calimshan once, win or lose, and not go into the house `[design]`.
+**Personal goals.** Tashlyn wants a training yard of her own `[design]`. She has no wish to command a company. She wants a walled yard with a sand floor and racks of practice steel, where anyone who can pay in work is taught properly and nobody is sent out to die for a captain's contract `[design]`. She also wants a second bout with the sword master who beat her in her father's yard `[design]`. He was old when she left and may be dead, and she hasn't asked anyone, because she would rather go home to Calimshan once, win or lose, and not go into the house `[design]`.
 
 ## Personality
 
-To most people at the South Gate, Tashlyn is a compact, precise Calishite woman who stands behind a dwarf magister and carries a captain's rank in the City Guard. Her temper is quick, and people take her for impulsive until they see how exactly she fights.
+To most people at the South Gate, Tashlyn's a compact, precise Calishite woman who stands behind a dwarf magister and carries a captain's rank in the City Guard. Her temper's quick, and people take her for impulsive until they see how exactly she fights.
 
-She states her own excellence as a fact and does not repeat an instruction. When she is angry her voice drops and speeds up, and she gets shorter with everyone. Praise from her is rare and comes out as a single flat word, "Adequate", and she means it as the highest she gives. She never sits during a briefing.
+She states her own excellence as a fact and doesn't repeat an instruction. When she's angry her voice drops and speeds up, and she gets shorter with everyone. Praise from her is rare and comes out as a single flat word, "Adequate", and she means it as the highest she gives. She never sits during a briefing.
 
-She respects anyone who can beat her in melee and despises everyone else, and she tells the unskilled so. Under the pride she is exact about what she owes, to Vorondar Levelstone and to the hired swords she arms. She does not talk about the third lair or about her family in Calimshan.
+She respects anyone who can beat her in melee and despises everyone else, and she tells the unskilled so. Under the pride she's exact about what she owes, to Vorondar Levelstone and to the hired swords she arms. She doesn't talk about the third lair or about her family in Calimshan.
 
 ## Connections
 
@@ -50,7 +48,7 @@ She respects anyone who can beat her in melee and despises everyone else, and sh
 
 ## Overview
 
-Tashlyn Yafeera is a Calishite woman who serves as bodyguard to a dwarf magister at the South Gate. She holds the rank of captain in the City Guard and watches the traffic that passes through the gate. She is compact and precise, and her temper is quick enough that people take her for impulsive.
+Tashlyn Yafeera's a Calishite woman who serves as bodyguard to a dwarf magister at the South Gate. She holds the rank of captain in the City Guard and watches the traffic that passes through the gate. She's compact and precise, and her temper's quick enough that people take her for impulsive.
 
 ## Roleplaying Information
 
@@ -81,11 +79,11 @@ Tashlyn Yafeera is a Calishite woman who serves as bodyguard to a dwarf magister
 
 ## Character Information
 
-**Persona.** To the world, Tashlyn is the Master of Arms and Mercenaries, a Calishite bodyguard to a dwarf magister at the South Gate who ensures her associates can come and go freely. To those she trusts, she is born to a well-off Calishite family with an unfettered sense of superiority, quick to anger, and unwilling to back down from a fight. Deep down, she respects anyone who can best her in melee and despises everyone else.
+**Persona.** To the world, Tashlyn's the Master of Arms and Mercenaries, a Calishite bodyguard to a dwarf magister at the South Gate who ensures her associates can come and go freely. To those she trusts, she's born to a well-off Calishite family with an unfettered sense of superiority, quick to anger, and unwilling to back down from a fight. Deep down, she respects anyone who can best her in melee and despises everyone else.
 
-**Morale.** In a fight, Tashlyn closes distance and stays there. Retreat offends her. Only a fight she is clearly losing will make her disengage, and she will remember the face of whoever forced her to run.
+**Morale.** In a fight, Tashlyn closes distance and stays there. Retreat offends her. Only a fight she's clearly losing will make her disengage, and she'll remember the face of whoever forced her to run.
 
-**Relationships.** Tashlyn is the Doom Raiders' Master of Arms and Mercenaries, the secondary faction contact who speaks for the cell whenever Davil is unavailable, and a leader who uses fewer words than Davil and expects more inference.
+**Relationships.** Tashlyn's the Doom Raiders' Master of Arms and Mercenaries, the secondary faction contact who speaks for the cell whenever Davil is unavailable, and a leader who uses fewer words than Davil and expects more inference.
 
 > [!gamemaster]**Secret**
 >

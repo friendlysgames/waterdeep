@@ -1,7 +1,5 @@
 # Senna Vael
 
-> Structuring draft.
-
 > [!gamemaster]**Gamemaster's Summary**
 >
 > - *Tiefling spy (Doom Raiders plant), neutral, she/her*. Stat block: **Spy**.
@@ -13,7 +11,7 @@
 
 ## Background
 
-Senna Vael is a tiefling who has worked bars in the Dock Ward for three years. Two of her three employers have moved on and the third will speak well of her, and she carries a reference letter sealed with a wine glass (Alexandrian remix, Appendix D). By every account she is an excellent bartender (Alexandrian remix, Appendix D).
+Senna Vael's a tiefling who has worked bars in the Dock Ward for three years. Two of her three employers have moved on and the third will speak well of her, and she carries a reference letter sealed with a wine glass (Alexandrian remix, Appendix D). By every account she's an excellent bartender (Alexandrian remix, Appendix D).
 
 Senna grew up in the Dock Ward, in the back room of a cookshop that her mother ran near the fish market `[design]`. She carried plates there as a small girl, and she noticed that customers who had flinched at her horns relaxed once she remembered what they had eaten the week before `[design]`. She has used that lesson ever since, with drink orders in place of dinners `[design]`. Three years ago her mother lost the cookshop because the landlord sold the building, and Senna took her first bar job that season to pay the rent on a smaller room `[design]`. She began painting the tips of her horns gold on her first night behind the bar, because a regular asked about them and the answer gave the two of them something to talk about `[design]`.
 
@@ -23,11 +21,11 @@ She has reported to Davil ever since on who visits the bars she works and what i
 
 On Ches 1, 1492 DR Senna still works her Dock Ward bar and still brings her reports to Davil on her night off `[design]`. She has told him that she wants a better post, and he has said that he will keep an ear out for one `[design]`.
 
-**Personal goals.** Senna wants her mother out of the damp room by the harbor and into a dry one with a window that opens `[design]`. She has priced two rooms in the Southern Ward and sets aside a coin from each tenday's retainer toward the deposit, and she has not told her mother where the extra money comes from `[design]`. She also wants a bar of her own, with a house rule that nobody is stared at and a sign that is her own and not a borrowed wine glass `[design]`. Last, she wants an employer who stays in one place for a full year, because she has not yet had one and she would like to learn what it is like to be kept on `[design]`.
+**Personal goals.** Senna wants her mother out of the damp room by the harbor and into a dry one with a window that opens `[design]`. She has priced two rooms in the Southern Ward and sets aside a coin from each tenday's retainer toward the deposit, and she hasn't told her mother where the extra money comes from `[design]`. She also wants a bar of her own, with a house rule that nobody is stared at and a sign that is her own and not a borrowed wine glass `[design]`. Last, she wants an employer who stays in one place for a full year, because she hasn't yet had one and she would like to learn what it is like to be kept on `[design]`.
 
 ## Personality
 
-To most people in the Dock Ward bars, Senna is a tiefling bartender with deep red skin, small curved horns painted gold at the tips and a tail that she keeps curled around one ankle while she sits (Alexandrian remix, Appendix D). She smiles easily, looks every customer in the eye and greets each regular with their usual order. She asks a few more questions than the job needs and lingers at tables where the talk turns interesting.
+To most people in the Dock Ward bars, Senna's a tiefling bartender with deep red skin, small curved horns painted gold at the tips and a tail that she keeps curled around one ankle while she sits (Alexandrian remix, Appendix D). She smiles easily, looks every customer in the eye and greets each regular with their usual order. She asks a few more questions than the job needs and lingers at tables where the talk turns interesting.
 
 ## Connections
 
@@ -35,7 +33,7 @@ She answers to **Davil Starsong** and nobody answers to her, and her mother, who
 
 ## Overview
 
-Senna Vael is a tiefling bartender with deep red skin and small curved horns painted gold at the tips. She has worked bars in the Dock Ward for three years and remembers every regular's usual drink. She smiles easily, listens well and is looking for a post with a bit more character.
+Senna Vael's a tiefling bartender with deep red skin and small curved horns painted gold at the tips. She's worked bars in the Dock Ward for three years and remembers every regular's usual drink. She smiles easily, listens well and is looking for a post with a bit more character.
 
 ## Roleplaying Information
 
@@ -66,16 +64,16 @@ Senna Vael is a tiefling bartender with deep red skin and small curved horns pai
 
 ## Character Information
 
-**Persona.** To the world, Senna is a tiefling bartender with a pleasant manner and an excellent memory for drink orders, who makes every patron feel remembered. To those who observe carefully, she asks more questions than a bartender needs to ask, and her interest in who sits with whom exceeds professional curiosity. Deep down, she reports to Davil on who comes and goes where she works, considers the work honest enough, and would tell anyone herself if Davil asked her to.
+**Persona.** To the world, Senna's a tiefling bartender with a pleasant manner and an excellent memory for drink orders, who makes every patron feel remembered. To those who observe carefully, she asks more questions than a bartender needs to ask, and her interest in who sits with whom exceeds professional curiosity. Deep down, she reports to Davil on who comes and goes where she works, considers the work honest enough, and would tell anyone herself if Davil asked her to.
 
-**Morale.** In a fight, Senna moves quickly to protect patrons and exits through the kitchen. She is not paid to fight.
+**Morale.** In a fight, Senna moves quickly to protect patrons and exits through the kitchen. She's not paid to fight.
 
-**Relationships.** Senna Vael is a Doom Raiders plant and a bartender candidate, a direct report to Davil Starsong. Her intelligence reports cover patron activity and faction traffic, not any single patron specifically, unless that patron becomes interesting.
+**Relationships.** Senna Vael's a Doom Raiders plant and a bartender candidate, a direct report to Davil Starsong. Her intelligence reports cover patron activity and faction traffic, not any single patron specifically, unless that patron becomes interesting.
 
 > [!gamemaster]**Secret**
 >
 > - Senna is a Doom Raiders plant who reports to Davil Starsong, and the Overview shows only a bartender. She belongs to the Doom Raiders and has no part in Manshoon's Zhentarim.
-> - Davil's standing instruction is that she deny nothing if she is found out and offer to work for whoever caught her. A check of her Dock Ward references turns up her third employer, a bar kept open by a Zhentarim front business.
+> - Davil's standing instruction is that she deny nothing if she's found out and offer to work for whoever caught her. A check of her Dock Ward references turns up her third employer, a bar kept open by a Zhentarim front business.
 
 **Tone:** Plain and procedural in the GM text, with a dry, warm regard for her manners in Background and Personality. The narrator treats her mother and her reports as real and plays neither for a joke.
 

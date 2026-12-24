@@ -1,7 +1,5 @@
 # Yagra Stonefist
 
-> Structuring draft.
-
 > [!gamemaster]**Gamemaster's Summary**
 >
 > - *Half-orc mercenary, neutral, she/her*. Stat block: **Thug (with modifications)**.
@@ -13,25 +11,25 @@
 
 ## Background
 
-Yagra Stonefist is a half-orc mercenary who lives in Waterdeep (Forgotten Realms Wiki, *Yagra Stonefist*, 5e) `[research: wiki only]`. The published adventure calls her a Black Network mercenary who is paid to protect Davil Starsong, and it says that she finds the job boring and passes the time by challenging adventurers to arm-wrestle (*Dragon Heist*, 5e). She is not one of the five Doom Raiders who joined the Zhentarim in the late 1480s DR, and Davil says that she came along later, once she had given the cell good reason to keep her (**The Zhentarim (Doom Raiders)**; the Doom Raiders First Meeting event).
+Yagra Stonefist's a half-orc mercenary who lives in Waterdeep (Forgotten Realms Wiki, *Yagra Stonefist*, 5e) `[research: wiki only]`. The published adventure calls her a Black Network mercenary who is paid to protect Davil Starsong, and it says that she finds the job boring and passes the time by challenging adventurers to arm-wrestle (*Dragon Heist*, 5e). She's not one of the five Doom Raiders who joined the Zhentarim in the late 1480s DR, and Davil says that she came along later, once she had given the cell good reason to keep her (**The Zhentarim (Doom Raiders)**; the Doom Raiders First Meeting event).
 
-Yagra grew up in an orc camp in the foothills of the Sword Mountains, the daughter of an orc father and a human mother `[design]`. She grew up settling quarrels by arm-wrestling, as the camp did, and she was beating grown hunters at it before she had finished growing `[design]`. She learned there that someone who loses a fair contest and is not laughed at will shake her hand afterward, and she has run her own contests that way since `[design]`.
+Yagra grew up in an orc camp in the foothills of the Sword Mountains, the daughter of an orc father and a human mother `[design]`. She grew up settling quarrels by arm-wrestling, as the camp did, and she was beating grown hunters at it before she had finished growing `[design]`. She learned there that someone who loses a fair contest and isn't laughed at will shake her hand afterward, and she has run her own contests that way since `[design]`.
 
 As a young woman she left the camp to look for paid work in the coast towns, and slavers took her on a coast road `[design]`. They chained her to a rowing bench on their ship, and when she tells it now she gives no count of the days `[design]`. Davil's people took the ship, and Davil asked her what she wanted to do next, and she said that she wanted to fight (the Doom Raiders First Meeting event). Nobody had asked her that before, in the camp or on the ship `[design]`.
 
-She did not join the Doom Raiders on the day of the rescue. Davil kept her on as hired muscle, and she worked doors and warehouse stairs in the Dock Ward for a season before the cell counted her as one of its own `[design]`. One night in that season she held a warehouse door alone for most of the night while the others finished a job, and Davil named her one of them afterward `[design]`. In those same months she watched Xanathar's Guild collectors beat a cook in a Dock Ward alley over a late payment, and she has hated the Guild with plain fury ever since `[design]`. Ziraj the Hunter let her follow him on a hunt years ago and taught her the marks that he leaves when he is wounded (**Ziraj the Hunter**; **The Zhentarim (Doom Raiders)**). She asked him because she wanted to be able to find any of her people who was hurt `[design]`.
+She didn't join the Doom Raiders on the day of the rescue. Davil kept her on as hired muscle, and she worked doors and warehouse stairs in the Dock Ward for a season before the cell counted her as one of its own `[design]`. One night in that season she held a warehouse door alone for most of the night while the others finished a job, and Davil named her one of them afterward `[design]`. In those same months she watched Xanathar's Guild collectors beat a cook in a Dock Ward alley over a late payment, and she has hated the Guild with plain fury ever since `[design]`. Ziraj the Hunter let her follow him on a hunt years ago and taught her the marks that he leaves when he is wounded (**Ziraj the Hunter**; **The Zhentarim (Doom Raiders)**). She asked him because she wanted to be able to find any of her people who was hurt `[design]`.
 
-By 1492 DR Yagra works the bar at the Yawning Portal from sundown until closing, which are the hours when Davil sits in his room upstairs, and she is his bodyguard (**The Zhentarim (Doom Raiders)**; the Doom Raiders First Meeting event). She leads interested visitors up to the curtained room where Davil waits (the Doom Raiders First Meeting event). If an adventurer is sympathetic to Zhent aims or an enemy of Xanathar, she can arrange a meeting with Davil (Forgotten Realms Wiki, *Yagra Stonefist*, 5e) `[research: wiki only]`. She arm-wrestles anyone who will sit down, because she enjoys it and because people relax once they have lost to her (*Dragon Heist*, 5e; Appendix D).
+By 1492 DR Yagra works the bar at the Yawning Portal from sundown until closing, which are the hours when Davil sits in his room upstairs, and she's his bodyguard (**The Zhentarim (Doom Raiders)**; the Doom Raiders First Meeting event). She leads interested visitors up to the curtained room where Davil waits (the Doom Raiders First Meeting event). If an adventurer is sympathetic to Zhent aims or an enemy of Xanathar, she can arrange a meeting with Davil (Forgotten Realms Wiki, *Yagra Stonefist*, 5e) `[research: wiki only]`. She arm-wrestles anyone who will sit down, because she enjoys it and because people relax once they have lost to her (*Dragon Heist*, 5e; Appendix D).
 
-**Personal goals.** Yagra wants to know what became of the rowers who were still chained to the benches when Davil's people took the ship `[design]`. Most of them were put ashore at a port that she did not see, and she has not asked Davil where, because she expects the answer to be a bad one `[design]`. She also wants to meet someone at the Yawning Portal who beats her at arm-wrestling without being let to, and she keeps a count of the people who held back `[design]`. Last, she wants a kitchen of her own with a pot big enough for her mother's camp stew and a table that seats the whole cell `[design]`.
+**Personal goals.** Yagra wants to know what became of the rowers who were still chained to the benches when Davil's people took the ship `[design]`. Most of them were put ashore at a port that she didn't see, and she hasn't asked Davil where, because she expects the answer to be a bad one `[design]`. She also wants to meet someone at the Yawning Portal who beats her at arm-wrestling without being let to, and she keeps a count of the people who held back `[design]`. Last, she wants a kitchen of her own with a pot big enough for her mother's camp stew and a table that seats the whole cell `[design]`.
 
 ## Personality
 
-To most people at the Yawning Portal, Yagra is seven feet of half-orc with purplish-grey skin, tousled black hair and shapely tusks. She wears a red jade pendant bearing the Zhentarim sigil openly, and she cracks her knuckles when she looks at a stranger.
+To most people at the Yawning Portal, Yagra's seven feet of half-orc with purplish-grey skin, tousled black hair and shapely tusks. She wears a red jade pendant bearing the Zhentarim sigil openly, and she cracks her knuckles when she looks at a stranger.
 
-She is loud, blunt and cheerful, and she swears in nearly every sentence without meaning anything by it. She takes words literally and misses sarcasm, and she calls people by what they are ("you, the tall one") until they have earned a name. She never lies to a friend, never flatters and never apologizes for winning.
+She's loud, blunt and cheerful, and she swears in nearly every sentence without meaning anything by it. She takes words literally and misses sarcasm, and she calls people by what they are ("you, the tall one") until they've earned a name. She never lies to a friend, never flatters and never apologizes for winning.
 
-She arm-wrestles patrons because she likes it and not to humiliate anyone, and a person who loses to her is left with a clap on the shoulder. She will not discuss Davil's business, the Doom Raiders' fronts or anything about the other cell, and she says that is Davil's to tell. She tells her own past flatly and without weight, which makes most listeners uncomfortable.
+She arm-wrestles patrons because she likes it and not to humiliate anyone, and a person who loses to her is left with a clap on the shoulder. She won't discuss Davil's business, the Doom Raiders' fronts or anything about the other cell, and she says that's Davil's to tell. She tells her own past flatly and without weight, which makes most listeners uncomfortable.
 
 ## Connections
 
@@ -45,7 +43,7 @@ She arm-wrestles patrons because she likes it and not to humiliate anyone, and a
 
 ## Overview
 
-Yagra Stonefist is a seven-foot half-orc who works the bar at the Yawning Portal. She wears a red jade pendant with the Zhentarim sigil openly and cracks her knuckles before she speaks to strangers. She greets newcomers by challenging them to arm-wrestle, and most people relax once they have lost to her. She is the bodyguard of Davil Starsong, the sun elf who holds court upstairs.
+Yagra Stonefist's a seven-foot half-orc who works the bar at the Yawning Portal. She wears a red jade pendant with the Zhentarim sigil openly and cracks her knuckles before she speaks to strangers. She greets newcomers by challenging them to arm-wrestle, and most people relax once they've lost to her. She's the bodyguard of Davil Starsong, the sun elf who holds court upstairs.
 
 ## Roleplaying Information
 
@@ -76,13 +74,13 @@ Yagra Stonefist is a seven-foot half-orc who works the bar at the Yawning Portal
 
 ## Character Information
 
-**Persona.** To the world, Yagra is seven feet of purplish-grey half-orc wearing a red jade Zhentarim pendant openly, cracking her knuckles at the Yawning Portal bar. To those she trusts, she arm-wrestles patrons because people relax after losing to her. Deep down, she tells the story of the slaver ship she was on before the Doom Raiders found her like an old weather report, wanting nothing for the telling.
+**Persona.** To the world, Yagra's seven feet of purplish-grey half-orc wearing a red jade Zhentarim pendant openly, cracking her knuckles at the Yawning Portal bar. To those she trusts, she arm-wrestles patrons because people relax after losing to her. Deep down, she tells the story of the slaver ship she was on before the Doom Raiders found her like an old weather report, wanting nothing for the telling.
 
-**Morale.** In a fight, Yagra fights with her pride. She is disappointed if someone interferes in a fair fight, but she goes straight to any of her people who is in danger, in armor and at a run, at any hour of the night. She does not knock politely.
+**Morale.** In a fight, Yagra fights with her pride. She's disappointed if someone interferes in a fair fight, but she goes straight to any of her people who's in danger, in armor and at a run, at any hour of the night. She doesn't knock politely.
 
-**Relationships.** Yagra is Davil Starsong's bodyguard, a Doom Raiders operative who appears as a tavern bouncer candidate (the **Trollskull Manor** guide), a Yawning Portal regular, and the friend who knows the marks Ziraj the Hunter leaves when he is wounded.
+**Relationships.** Yagra's Davil Starsong's bodyguard, a Doom Raiders operative who appears as a tavern bouncer candidate (the **Trollskull Manor** guide), a Yawning Portal regular, and the friend who knows the marks Ziraj the Hunter leaves when he's wounded.
 
-**Tone:** Plain and procedural in the GM text, with a blunt, cheerful humor about the arm-wrestling and the knuckles in Personality and the Overview. The narrator tells her past as flatly as she does and does not pity her.
+**Tone:** Plain and procedural in the GM text, with a blunt, cheerful humor about the arm-wrestling and the knuckles in Personality and the Overview. The narrator tells her past as flatly as she does and doesn't pity her.
 
 ---
 
