@@ -14,10 +14,10 @@ The alley is the campaign's home, and its people should feel like neighbours: fa
 - **Personality in speech:** Wry amusement covers real care. He offers help as a complaint ("Fine, I'll fix it, it's an eyesore"). Pride in good work shows in understatement ("It'll hold."). He complains that his brother Melannor never visits in a way that's clearly about missing him.
 - **Quirks:** He judges furniture out loud. He knocks on wood to test it while he talks. He answers compliments with "It's just wood."
 - **Signature phrases:** "It'll hold." / "That's not a door, that's a suggestion." / "Tell my brother to visit."
-- **Never:** He never gushes, never lies about a bad job, and never charges a neighbour full price.
+- **Never:** He never gushes, never lies about a bad job, and never charges a neighbor full price.
 - **Sample lines:**
-  - *Greeting:* "You're the new owners. Your front door's hung like shit. I'll bring tools."
-  - *Business:* "Oak for the bar. Pine'll warp by spring and you'll blame me."
+  - *Greeting:* "You've got the old tavern's keys? That front door's hung like shit. I'll bring tools."
+  - *Business:* "Oak for a bar. Pine'll warp by spring and you'll blame me."
   - *Under pressure:* "Get behind the counter. Nobody's coming into the Bent Nail tonight."
 
 ---
