@@ -19,7 +19,7 @@ This skill captures how the Ember campaign writes its Setting Compendium, Gazett
 | `adventure-reloaded` | Page architecture (NPC page, Organization page), GM zones, callout syntax, Milestone Points |
 | `ember-voice` | **Sentence-level voice for everything**: rhythm and length targets, the AI-tell catalogue, setting and guide voice with verbatim Ember examples, `voicecheck.py` |
 | `ttrpg-sourcebook-style` | Sentence construction, consequence-layered facts, tension, header discipline, clarity over atmosphere |
-| **`ember-setting-style`** | The four audience voices, entry shape and information order, the historian aside, secrets handling, GM-advice register, gazetteer conventions, naming and dating |
+| **`ember-setting-style`** | The four audience voices, entry shape and information order, Volo as author and Elminster's corrections, secrets handling, GM-advice register, gazetteer conventions, naming and dating |
 
 **Precedence when they disagree:** how sentences sound (rhythm, length, tells) → `ember-voice`, which you should load first. Page structure → `adventure-reloaded`. Sentence craft → `ttrpg-sourcebook-style`, except for the first-sentence rule in Section 3 below, where this skill wins. Voice, audience, and entry order → this skill. CLAUDE.md rules (Players'/GM superset split, zero-prep, no dice, structuring-draft limits) override all three.
 
@@ -31,8 +31,8 @@ For adventure scenes (events, keyed rooms), use `ember-adventure-style` instead.
 
 | Text | Narrator | Addresses | Tense | Register |
 |---|---|---|---|---|
-| Lore (history, myth, deity, organization, place) | Confident third person, with an in-world historian's signed asides | No one directly | Past for history; present for current state | Grave, played straight |
-| Historian aside | The in-world historian, first person | The reader, as a colleague | Mixed | Wry, personal, opinionated |
+| Lore (history, myth, deity, organization, place) | Volo's account in a confident third person, with Elminster's signed corrections (Section 5) | No one directly | Past for history; present for current state | Grave, played straight |
+| Elminster's correction | Elminster, first person where needed | Volo, by name | Mixed | Weary, dry, exact |
 | GM guidance | The design team, "we" | The GM as "you" | Present | Collegial, explanatory, direct |
 | Players' Guide | The design team, "we" | The player as "you"; the PC as "your character" | Present | Warm, inviting, occasionally exclamatory |
 
@@ -42,7 +42,7 @@ Never let the voices bleed. GM advice does not slip into lore narration, and lor
 
 ## 2. Lore Voice
 
-**Played straight.** History, myth, and faction lore are grave. No narrator wit, no winking, no modern idiom. Wit is allowed in three places: the historian aside (Section 5), the closing line of a minor NPC blurb, and the dry, gentle humour of Notable Figures personality prose ("it was little surprise to anyone when he was found quite dead amidst a mountain of books").
+**Played straight.** History, myth, and faction lore are grave. No narrator wit, no winking, no modern idiom. Wit is allowed in three places: Volo's own account and Elminster's corrections (Section 5), the closing line of a minor NPC blurb, and the dry, gentle humour of Notable Figures personality prose ("it was little surprise to anyone when he was found quite dead amidst a mountain of books").
 
 **Confident by default.** State present-day and recent facts without hedging. Uncertainty is marked **claim by claim**, with a fixed set of constructions, never spread across a whole passage:
 
@@ -93,7 +93,7 @@ General order for any lore entry:
 2. **Metadata**, as terse key-value fragments, not sentences. Deity: Areas of Concern / Domains / Symbol. Myth: Origin / Knowledge (who knows it). Historical figure: Occupation / Period / Affiliation.
 3. **Motto or edict** (deities, some factions): a single imperative sentence as a blockquote. *Protect those in need.*
 4. **Opening narrative**, 2–4 paragraphs: nature, personality, current situation.
-5. **Historian aside** (Section 5), after the first one or two paragraphs.
+5. **Elminster's correction** (Section 5), after a paragraph where Volo needs one.
 6. **H2/H3 subsections**, general to specific.
 7. **GM Notes** (Section 6), after the player-safe narrative.
 8. **`## Overview`**, always last in lore; last before the Read Aloud in gazetteer entries (Section 9).
@@ -105,21 +105,26 @@ General order for any lore entry:
 
 ---
 
-## 5. The Historian Aside
+## 5. Volo and Elminster
 
-Ember's signature device is the in-world historian's **signed first-person aside**. Ember's historian, Laeora, personally knew gods and heroes; her notes interrupt the third-person account like marginalia:
+Ember's setting pages have an in-world historian, Laeora, who personally knew gods and heroes. She signs notes in the first person, and on some pages, such as Auria Fisher's Connections, the whole section is hers.
 
-> *I've often spoken with Alar about her own creation … She believes she was formed before the Weave even took shape, speaking of those void-black memories with a terrifying glint in her golden eyes.*
-> *~Laeora*
+**In this campaign the author is Volothamp Geddarm.** He wrote the setting guide, so a finished setting page is his account from its first line to its Overview. He narrates and does not sign. **Elminster annotates him**: a short signed correction follows a paragraph where Volo is wrong, flattering or uninformed.
 
-**In this campaign the historian is Volothamp Geddarm**, the author of *Volo's Guide to Monsters*, who appears in the Yawning Portal at the campaign's opening. His asides are vain, well-traveled, name-dropping, and not always reliable. That suits a campaign about secrets. **Write every aside, and anything else Volo writes, in his written voice**: see "Volo's written voice" in `character-voices` (`voices/independents-allies.md`), modeled on his own *Volo's Guide to Cormyr*. In short: he addresses the reader, undercuts himself in a parenthesis, gives specific advice, prices or ratings, marks hearsay as hearsay, and learned it by getting into trouble.
+> *It is not, Volo. Asper drew changes for the house, and Mirt has built all but the last, a gallery facing the harbor, which he has put off for two years.*
+>
+> *~Elminster*
 
 Rules:
-- **At most one aside per major entry** (deity, faction, ward, era). None on minor entries.
-- Placed **after one or two paragraphs** of third-person narration, as a blockquote signed `~Volo`.
-- 2–5 sentences, first person, with a personal detail the third-person prose could not know or would not say. At most two parentheses, and no punchline closer.
-- The aside **never contains a GM secret**. Players may read it. Volo may be wrong; the GM Notes say where.
-- The aside replaces the closing folk quote from `ttrpg-sourcebook-style` on any entry that has one. Use one in-world voice per entry, not two. Gazetteer places and minor entries keep the folk quote if they need an in-world voice.
+- **The register stays Ember's.** The prose is plain and encyclopedic, with short paragraphs, reputation first, and thin sources admitted. Volo's manner sits on top of it: one parenthesis or so per section, hearsay marked as hearsay, a price or a rating where he has one, and a single address to the reader at most.
+- **Both voices have profiles** in `character-voices` (`voices/independents-allies.md`, "Volo's written voice" and "Elminster's corrections"). Read them before you write either.
+- **Volo never states a secret as fact.** He knows what a well-connected gossip could have learned by Ches 1, 1492 DR.
+- **Elminster may state a secret only on a page written for the GM**, such as a Notable Figures page. On any page that players may read he corrects history, prices and flattery, and the hidden truth goes in GM Notes or a Secret callout.
+- **Some secrets belong to neither of them:** the Cassalanters' pact and cult, who Captain Zardoz Zord is, and where the Stone and the Eyes are. Those go in a Secret callout on every page.
+- **Drafts have neither voice.** A structuring draft is plain third person with its sources. The two voices arrive in the prose pass.
+- One in-world voice frame per entry: a page in Volo's hand takes no closing folk quote from `ttrpg-sourcebook-style`.
+
+The page order, lengths and conversion steps for Notable Figures are in `docs/plans/setting-compendium-finished-figure-style.md`. The approved model is `campaign/pilots/02-mirt-ember-volo-pilot.md`.
 
 ---
 
@@ -162,7 +167,7 @@ Ember's GM Guide talks to the GM as a colleague.
 - **"You" and "your character,"** warmer than the GM Guide. An exclamation point is allowed at a welcome or a genuine highlight. Never more than one per page.
 - **Declare the spoiler policy once.** Ember states the player/GM split a single time on the Setting Overview page (*"Player sections contain information generally known by most inhabitants … Gamemaster sections contain more specialized information known only to select individuals"*). It is not repeated per page. Our equivalent lives in `about-this-campaign.md`.
 - **Rules as concrete gameplay statements.** Bulleted, with parallel bold lead-ins and a short clause each: *"**A substitute for a Skill Check** …"*, *"**A bonus to a Skill Check** …"*. Players are told what they can do, not given abstract mechanics.
-- **Setting content is the in-world common-knowledge tier:** what an ordinary Waterdhavian knows. No GM Notes, no Secrets, no historian aside that hints at a secret.
+- **Setting content is the in-world common-knowledge tier:** what an ordinary Waterdhavian knows. No GM Notes, no Secrets, no line from Volo or Elminster that hints at a secret.
 
 ---
 
@@ -221,7 +226,7 @@ Ember never does these. Do not invent them:
 - Silent rule changes (always label a Rules Override)
 - A rule with no stated reason
 - Rumor tables detached from places and people
-- More than one historian aside per entry
+- A signed Volo aside on a page that he already narrates
 
 ---
 
@@ -231,8 +236,8 @@ Ember never does these. Do not invent them:
 2. Confirm the page shape from `adventure-reloaded`. For lore and gazetteer entries, lay out the order from Section 4 or Section 9.
 3. Write the identity first sentence (Section 3). Then draft with `ttrpg-sourcebook-style` sentence craft.
 4. Mark uncertainty claim by claim, and move myth doubt into the Overview.
-5. Place any historian aside, keeping it free of secrets. Put hidden truth in GM Notes or a Secret.
+5. On a finished page, write the account in Volo's hand and place Elminster's corrections (Section 5). On a page that players may read, keep both free of secrets and put hidden truth in GM Notes or a Secret.
 6. For GM guidance, pair every recommendation with its reason, and label any Rules Override.
 7. Write the `## Overview` last, and check it could stand alone as the whole page.
 8. Run `python3 .claude/skills/ember-voice/scripts/voicecheck.py <file>` and fix every TELL.
-9. Run the CLAUDE.md prose pipeline (`deslop-text` + `no-ai-slop` → `humanize-prose`). The historian aside and quoted speech count as character voice for the dialogue exemption.
+9. Run the CLAUDE.md prose pipeline (`deslop-text` + `no-ai-slop` → `humanize-prose`). Elminster's corrections and quoted speech count as character voice for the dialogue exemption.
