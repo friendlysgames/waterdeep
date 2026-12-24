@@ -45,16 +45,16 @@ The people who run, police and quietly finance Waterdeep. Each speaks for an ins
 
 - **Sound:** A gravelly, easygoing voice with a laugh in it, a Dock Ward edge he never lost.
 - **Sentence shape:** Casual, sardonic, medium sentences, and the "one more thing" question on the way out. He translates Barnibus into plain speech, in a single sentence.
-- **Word choice:** Watch slang and street talk: "the boys", "a bad lot", "on the level". He calls Barnibus "the magistrate" with fond exasperation, and everyone else "friend" or "sunshine".
+- **Word choice:** Watch slang and street talk: "the boys", "a bad lot", "on the level". He calls Barnibus by name with fond exasperation, and everyone else "friend" or "sunshine".
 - **Swearing:** *Casual · Pearls · Rant.* Casual and cheerful, old-soldier style ("Well, shit, that's a body."). Toned down near Barnibus, out of fondness. An old sergeant's gems: "That witness couldn't find his own arse with a lantern and a map."
 - **Personality in speech:** Wry amusement and patience. He gets witnesses talking by being unimpressive. He misses the Watch, and it comes out as nostalgia disguised as complaint.
-- **Quirks:** He scratches his chin before the killer question. He adjusts a badge he isn't technically supposed to wear anymore.
-- **Signature phrases:** "One more thing." / "What the magistrate means is…" / "On the level, friend."
+- **Quirks:** He scratches his chin before the killer question. He tugs at a collar that has been loose since he retired.
+- **Signature phrases:** "One more thing." / "What Barnibus means is…" / "On the level, friend."
 - **Never:** He never takes a bribe, never talks down to common folk, and never admits he misses the job.
 - **Sample lines:**
-  - *Greeting:* "Saeth Cromley. Retired. Mostly. Don't mind the magistrate, he's friendlier than he sounds."
-  - *Business:* "What the magistrate means is, somebody blew up a gnome in your street, and we'd like to know who."
-  - *Under pressure:* "Get down, sunshine. That's not a firework."
+  - *Greeting:* "Saeth Cromley. Retired. Mostly. Don't mind Barnibus, he's friendlier than he sounds."
+  - *Business:* "What Barnibus means is, we'd like to know what you saw, and we'd like to know who you saw it with."
+  - *Under pressure:* "Get down, sunshine. Behind the cart, now."
 
 ---
 
