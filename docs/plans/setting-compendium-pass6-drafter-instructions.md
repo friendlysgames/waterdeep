@@ -28,6 +28,7 @@ Binding for every `prose-drafter` agent drafting a Pass 6 page. Read `setting-co
 - **Zardoz Zord:** J.B. Nevercott and Captain Zardoz Zord are two figures in any public Overview.
 - **Tags:** wiki-only lines carry `[research: wiki only]` and cite the wiki page and edition as the Ott page does ("edition not tagged" where the wiki prints none). A bridging inference is small and carries `[research]`. Each invented sentence carries `[design]`. Where a wiki claim conflicts with the campaign, follow the campaign and list the conflict.
 - **Alexandrian PDF quotes** in the notes were transcribed from page images. Use the facts, and do not quote them in the body.
+- **Other figures' pronouns.** Every other figure your page mentions keeps the pronouns in their own page's Summary, so open that page before you write "he" or "she" about anyone. Fala Lefaliir is they/them.
 - **Bold names** must match the H1 of an existing page. Check the target file.
 - **Conflicts:** follow the page-specific calls in your task and decide nothing beyond them. Record each conflict in Draft Notes with both `file:line`. A conflict only the user can settle goes first in the Conflicts bullet.
 
