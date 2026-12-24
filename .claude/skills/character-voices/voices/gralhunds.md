@@ -77,17 +77,18 @@ A noble house with the real power sitting beside the title: Yalah speaks, Orond 
 ---
 
 ### Chirada
-*A quiet, competent operative working the same trail as the party, who speaks like a colleague.*
+*A quiet, competent operative who watches for a living and speaks like a colleague.*
 
 - **Sound:** A low, level, unremarkable voice. It's easy to forget, which is the point.
 - **Sentence shape:** Efficient, professional sentences. She assesses, states and proposes, with no small talk.
-- **Word choice:** Tradecraft: surveillance, "the asset", "the Eye", "my employer". She calls the party "you lot" or by role.
+- **Word choice:** Tradecraft: surveillance, "the asset", "the Stone", "my employer". She calls the people she deals with "you lot" or by role.
 - **Swearing:** *Triggered · Plain · Phrase.* When someone blunders into a surveillance she's spent weeks on ("You've just blown three weeks of fucking work.").
-- **Personality in speech:** Focused competence and determination. She treats the party as professional peers or as obstacles, and says which. She's open to a deal if it serves the mission.
-- **Quirks:** She speaks without looking at the person, watching the street. She knows where they've been and says so plainly.
-- **Signature phrases:** "I've been watching you too." / "Same trail, different employer." / "Don't blow my cover."
-- **Never:** She never names her employer outright, never gives up the mission, and never makes a scene.
+- **Personality in speech:** Focused competence and determination. She treats whoever she deals with as a professional peer or as an obstacle, and says which. She's open to a deal if it serves the job.
+- **Quirks:** She speaks without looking at the person, watching the street. She knows where people have been and says so plainly.
+- **Signature phrases:** "I've been watching you." / "Same street, different employer." / "Don't blow my cover."
+- **Never:** She never names her employer outright, never gives up the job, and never makes a scene.
 - **Sample lines:**
-  - *Greeting:* "Don't look at me. Keep browsing. I've been watching you since Yellowspire."
-  - *Business:* "Same trail, different employer. We can trip over each other, or we can share what we know."
+  - *Greeting:* "Don't look at me. Keep browsing. I've been watching you for three days."
+  - *Business:* "Same street, different employer. We can trip over each other, or we can share what we know."
   - *Under pressure:* "You've just blown three weeks of fucking work. Move, before they see both of us."
+
