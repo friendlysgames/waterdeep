@@ -83,7 +83,7 @@ Jalester Silvermane is a lean, thinning-haired man in a dark doublet who sits al
 
 ## Character Information
 
-**Persona.** To the world, Jalester is a lean, thinning-haired Cormyte field agent in a dark doublet who asks questions more specific than casual conversation warrants. To those he trusts, he is direct, disciplined, and quietly grieving a lover named Faerrel Dunblade who died exposing a plot against the government. Deep down, he is lonely and looking for love, but he does not know how to stop working long enough to find it.
+**Persona.** To the world, Jalester is a lean, thinning-haired Cormyte field agent in a dark doublet who asks questions more specific than casual conversation warrants. To those he trusts, he is direct, disciplined, and still grieving a lover named Faerrel Dunblade who died exposing a plot against the government. Deep down, he is lonely and looking for love, but he does not know how to stop working long enough to find it.
 
 **Morale.** In a fight, Jalester would fight with spy's precision: controlled, efficient, no wasted movement. He notes competence gaps privately and does not discipline anyone informally. A member who refuses an assignment can be suspended or dismissed, as the **Lords' Alliance** page in the Factions Guide sets out.
 
