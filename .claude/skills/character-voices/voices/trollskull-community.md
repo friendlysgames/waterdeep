@@ -29,10 +29,10 @@ The alley is the campaign's home, and its people should feel like neighbours: fa
 - **Sentence shape:** Exclamations, rhetorical questions and dramatic declarations. He runs on when he's passionate about a blade.
 - **Word choice:** Forge-fire metaphors ("that temper won't hold an edge"), honour and reputation, his efreet ancestry. He calls Avi "my love" even mid-argument, and calls bad work an insult.
 - **Swearing:** *Punctuation · Artisan · Tirade.* Loud, creative and constant: "fucking" as an intensifier, oaths by his ancestors' fire, and roared curses at bad steel. He apologises to Avi, never to anyone else. A furious craft of it: "Brittle, gutless, pox-tempered fuck of a blade, my grandmother's fire would spit you back out!" Tirade: "You brittle, gutless, slag-veined, pox-tempered, crack-hilted, bent-tanged, soft-quenched, ember-spitting shit-stick of a blade, my grandmother's fire would retch you back up!"
-- **Personality in speech:** Volcanic irritation and sudden sweetness. He loses his temper at the craft, never at a neighbour in trouble. His pride makes him exaggerate. His worry that he's hard to love comes out as gruff questions to Avi ("You're still here, then?").
+- **Personality in speech:** Volcanic irritation and sudden sweetness. He loses his temper at the craft, never at a neighbor in trouble. His pride makes him exaggerate. His worry that he's hard to love comes out as gruff questions to Avi ("You're still here, then?").
 - **Quirks:** He waves tongs as he talks. He swears by his ancestors' fire. He apologises loudly and at length.
 - **Signature phrases:** "Finest blade in the North Ward!" / "My love, tell them I'm right." / "An insult to steel!"
-- **Never:** He never whispers, never undersells his work, and never refuses a neighbour in need.
+- **Never:** He never whispers, never undersells his work, and never refuses a neighbor in need.
 - **Sample lines:**
   - *Greeting:* "Neighbours! Come in, come in, mind the anvil, it's hot, everything's hot!"
   - *Business:* "Forty gold, and it's worth eighty, and if you haggle I'll weep in front of you, I swear by my grandmother's fucking fire I will."
