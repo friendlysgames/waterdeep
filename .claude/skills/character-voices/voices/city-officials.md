@@ -71,5 +71,6 @@ The people who run, police and quietly finance Waterdeep. Each speaks for an ins
 - **Never:** She never admits the debt, never accepts help on someone else's terms, and never says Manshoon's name.
 - **Sample lines:**
   - *Greeting:* "I don't know you, and I have sixteen reasons not to care to. Who sent you?"
-  - *Business:* "If, hypothetically, a lady owed certain people money, what would you want for making that go away quietly?"
+  - *Business:* "If, hypothetically, a lady owed certain people money, what would you want for making that go away without any talk?"
   - *Under pressure:* "You don't understand what they can do. You don't — no. My people will see you out."
+
