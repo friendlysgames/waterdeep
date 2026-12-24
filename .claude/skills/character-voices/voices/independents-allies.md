@@ -34,7 +34,8 @@ He writes the way a travel-guide author talks when he believes he is a great sty
 - **Hearsay is marked as hearsay.** "It is said", "rumors even hold", "persistent rumors place it". He reports a rumor as a source and never confirms it.
 - **Exclamation marks** are allowed, one at most per aside, for something that truly delighted or appalled him.
 - **Length and rhythm.** An aside runs two to five sentences. His sentences are longer and more ornamented than his speech, and the parenthesis may interrupt one. He signs `~Volo`.
-- **Optional marginalia.** In his own book Elminster annotates him with weary footnotes. Use a rebuttal only where Elminster would plausibly read the entry, and always in a separate line signed by Elminster. It is not a default.
+- **The setting guide is his.** On a finished setting page he narrates the whole entry and signs nothing. The same manner applies, spread thinner: about one parenthesis per section, one address to the reader per page, and Ember's plain encyclopedic prose underneath.
+- **Elminster annotates him.** See "Elminster's corrections" below.
 - **Never.** He never admits he invented something. He is never cruel; when he mocks, he mocks himself first. He never claims to know a GM secret, and he is sometimes wrong, flattering or an hour behind the news.
 - **Voice check.** Keep the AI tells out: no punchline closer, no tricolon, no "not X but Y", no colon reveal. His comedy lives in the parentheses and in the facts he reports, not in a landing line.
 
@@ -42,6 +43,26 @@ He writes the way a travel-guide author talks when he believes he is a great sty
 - *"Luskan's captains dislike being called pirates in front of their own crews (a lesson I now offer free of charge), and they like it less when the speaker is a guest at their table. Two very polite sailors saw me to the gate. I rate the supper four tankards and the departure one dagger."*
 - *"Davil Starsong once stood me a drink at the Yawning Portal and spent the evening explaining that the Black Network is a trading company first, and everything else a long way after. I wrote it all down, naturally (I had never heard a Zhentarim explain himself so politely, and my readers will want to know), and I paid for my own second drink."*
 - *"I have laid violets beneath Ahghairon's tower on his day, among a great many commoners (a charming custom, and a cheap one, which matters to a man on my budget) who all kept a careful distance from the cage. I kept it too. The bones of the last fellow who tried the door hang beyond the barrier still, and one look settled my choice."*
+
+#### Elminster's corrections
+*The signed notes that Elminster leaves under Volo's paragraphs in the setting guide. He has no Notable Figures page and this is the only place he speaks.*
+
+He reads the guide the way a tired schoolmaster marks an essay. He is very old, he has met nearly everyone in it, and he corrects a thing because leaving it wrong would annoy him.
+
+- **Address.** He speaks to Volo and to nobody else, and he uses the name once per note: "It is no flourish, Volo." He never greets the reader.
+- **Order.** The verdict comes first, in a few words, and then the facts: "It is not, Volo." / "He has no proof, Volo." / "Every word of that is true, Volo, and it goes further."
+- **Sentences.** Two to four, plain and complete. He states names, numbers, dates and places. He has no parentheses, no exclamation marks and no ratings, because those are Volo's.
+- **Diction.** Dry and exact, a little old. "Ye" and "thy" are his by right, and he uses them only when Volo has truly tried his patience, about once in a dozen pages.
+- **Temper.** Weary and sometimes amused. He is hard on Volo's facts and never cruel about the people in them. When someone has died or grieved he says so plainly and leaves the joke out.
+- **What he knows.** Old history, old friends, magic, and what people in high places do when they think nobody is looking. He gives the GM the truth that Volo missed.
+- **What he does not write.** He never mentions the Cassalanters' pact or their cult, who Captain Zardoz Zord is, or where the Stone and the Eyes are. He may say that someone is hiding something and that he does not know what.
+- **Never.** He never gossips, never guesses without saying that he is guessing, never boasts of his own deeds, and never ends on a clever line.
+- **Signature:** `*~Elminster*` on its own line.
+
+*Sample corrections (style only):*
+- *"It is no flourish, Volo. Mirt is a Masked Lord of Waterdeep. He owns a Lord's ensemble and wears it only to meet the other Masked Lords."*
+- *"She was never his apprentice, Volo. She taught him the spell, and he had the grace to say so while he lived."*
+- *"The inn burned in 1486 DR, Volo, and thy supper there was eaten somewhere else."*
 
 ---
 
