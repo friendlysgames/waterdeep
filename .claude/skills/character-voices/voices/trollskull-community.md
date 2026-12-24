@@ -88,7 +88,7 @@ The alley is the campaign's home, and its people should feel like neighbours: fa
 - **Signature phrases:** "Fair price for a fair answer." / "Interesting." / "I find things. It's what I'm for."
 - **Never:** He never loses composure in public, never reveals his nature, and never takes a case that would draw powerful attention.
 - **Sample lines:**
-  - *Greeting:* "You're the tavern people. Sit down. You've a nice way of standing in a doorway, like you expect it to bite."
+  - *Greeting:* "You're new to the alley. Sit down. You've a nice way of standing in a doorway, like you expect it to bite."
   - *Business:* "Five gold a day and expenses. I'll have a name within the tenday. Interesting."
   - *Under pressure:* "Now, let's not be hasty. Nobody here wants to see what I look like when I'm hasty."
 
